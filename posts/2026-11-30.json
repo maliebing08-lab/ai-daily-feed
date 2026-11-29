@@ -1,0 +1,55 @@
+{
+  "date": "2026-11-30",
+  "headline": "三星人形机器人将亮相 CES",
+  "intro": "今天的焦点偏向工业落地和代理使用。三星电子向董事会演示了首款人形机器人原型，并计划在 2027 年 1 月的 CES 向公众展示，重点是用于制造任务的全身控制和手部操作。支付公司 Stripe 的数据显示，刚刚过去的黑色星期五是迄今 AI 购物代理最繁忙的一天。同时，安全公司 Strac 推出了针对终端上编码代理和 MCP 服务的管控工具，Qure.ai 在放射学年会上发布了可编排诊疗路径的代理平台，也有实践文章讨论如何给代理工作分层以控制成本。",
+  "excerpt": "三星计划在明年 CES 展示首款人形机器人，Stripe 称黑色星期五成为购物代理最忙一天，此外还有终端代理安全和医疗流程方面的新工具。",
+  "tags": [
+    "机器人",
+    "工业应用",
+    "Agent",
+    "安全",
+    "医疗AI"
+  ],
+  "items": [
+    {
+      "title": "三星人形机器人将亮相 CES",
+      "summary": "据韩国联合通讯社 11 月 29 日报道，业界人士当天表示，三星电子计划在 2027 年 1 月 6 日至 9 日于拉斯维加斯举行的 CES 上，首次向公众展示自研人形机器人。上周四，公司董事会在首尔南部的机器人研究中心观看了原型演示，内容集中在全身控制，以及用手臂和手抓取、操作物体的能力。该计划出现在公司 7 月成立直属联席首席执行官 Roh Tae-moon 的机器人业务部门之后。报道称，三星被认为把 Galaxy 折叠屏手机铰链所用的精密加工与装配技术用到了机器人手上，并强调手部灵巧是制造场景落地的关键。",
+      "insight": "对制造企业来说，眼下仍是原型演示，真正能力要等到 CES 上的公开展示才能评估；三星把重点放在手部操作而不是表演动作，说明它优先考虑工厂里的实际作业。",
+      "source": "Yonhap News Agency",
+      "source_title": "Samsung to debut its 1st humanoid robot at CES 2027",
+      "url": "https://en.yna.co.kr/view/AEN20261129001300320"
+    },
+    {
+      "title": "黑色星期五成购物代理最忙一天",
+      "summary": "据 The Decoder 11 月 29 日报道，Stripe 首席经济学家 Ernie Tedeschi 援引 Stripe 和 Link 的数据称，11 月 27 日的黑色星期五是迄今 AI 购物代理最繁忙的一天。交易笔数比此前最高纪录高出 36%，支出较前一个周五增长 95%，购买次数增长 71%，使用人数增长 49%，其中三分之一是首次使用。零售在支出中所占比例约为 10 月平均水平的两倍，单笔从 1 美元到超过 1 万美元不等。Stripe 未公布绝对金额和在整体电商中的占比。",
+      "insight": "购物代理已经能完成从几美元到上万美元的下单，但在整体交易里仍可能只占很小一部分；要在业务里接入这类代理，还需要看支付和平台是否开放，以及授权和撤销是否清晰。",
+      "source": "The Decoder",
+      "source_title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+    },
+    {
+      "title": "Strac 推出终端代理安全工具",
+      "summary": "Strac 11 月 29 日在 Y Combinator 发布了 Strac AI Security。该工具在 Mac 和 Windows 电脑上发现员工使用的 AI 应用、代理和 MCP 服务器，并对照 2,076 种工具的目录评级，同时标记配置中的凭证和用公司邮箱登录的个人套餐。它在 Claude Code、Cursor、Codex 等编码工具里加入本地钩子，可在调用执行前阻止读取密钥、拦截未批准的 MCP，并在流量中打码敏感信息。决策在电脑本地完成，可按 Monitor、Ask、Block 三档逐步启用。",
+      "insight": "编码代理一旦拥有开发者权限，就可能在一次任务里连续读取密钥或调用未审批的 MCP；把检查放在终端本地，并且先监控再拦截，比较适合已经在用这些工具的团队。",
+      "source": "Y Combinator",
+      "source_title": "Strac AI Security: See every AI tool and agent on your laptops, and control what they do",
+      "url": "https://www.ycombinator.com/launches/YCC-strac-ai-security-see-every-ai-tool-and-agent-on-your-laptops-and-control-what-they-do"
+    },
+    {
+      "title": "Qure.ai 发布可编排的诊疗代理",
+      "summary": "Qure.ai 11 月 29 日在芝加哥举行的 RSNA 2026 年会上发布了新一代护理协调平台 qTrack，以及面向胸片的 AI 报告起草功能。公司称，新版 qTrack 采用代理式 AI，医院可以把本院的临床规范转成可执行流程：在报告签发、AI 检出发现或患者爽约时，把任务分给相应人员，并与其影像产品和医院电子病历对接，医护仍保留临床决策。报告起草先用于胸片，生成全文草稿供医生审改和签署。公司还称其产品在美国已有 40 项 FDA 许可发现，部署于 250 多家医院。",
+      "insight": "医疗影像 AI 正在从找出病灶，转向把后续随访和报告起草纳入同一套流程；关键仍是医院能否自己配置规则，以及医生是否对草稿和分诊结果做最终确认。",
+      "source": "PR Newswire",
+      "source_title": "Qure.ai Unveils Next-Generation Care Coordination Platform and New AI Reporting Capability at RSNA 2026",
+      "url": "https://www.prnewswire.com/news-releases/qureai-unveils-next-generation-care-coordination-platform-and-new-ai-reporting-capability-at-rsna-2026-302952143.html"
+    },
+    {
+      "title": "代理成本应把判断交给贵模型",
+      "summary": "VentureBeat 11 月 29 日刊发的实践文章提出，生产环境里代理的大部分费用花在反复阅读上下文，而不是做决定。文中援引 COLM 2026 的研究：在 SWE-bench 任务上，8 个前沿模型完成一次代理编程任务所用的 token，大约是普通代码对话一轮的 1,200 倍；Vantage 的遥测则显示，典型会话约 85% 的费用来自输入 token。作者建议用前沿模型做规划和复核，用便宜或本地模型执行已写清的改动，并提醒本地层不适合自我验收。",
+      "insight": "给代理省钱的关键不是换一个更便宜的总模型，而是避免让贵模型去读那些只需要执行的大段上下文，并单独安排核查，而不是让便宜模型给自己打分。",
+      "source": "VentureBeat",
+      "source_title": "How to cut the cost of running AI agents by reserving frontier models for tasks that require judgment",
+      "url": "https://venturebeat.com/ai/how-to-cut-the-cost-of-running-ai-agents-by-reserving-frontier-models-for-tasks-that-require-judgment"
+    }
+  ]
+}
