@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-01",
+  "headline": "AWS Quick 推出文档表格与幻灯片",
+  "intro": "今天的重点是办公软件和实验室、工厂里的落地应用都有新进展。AWS 为 Quick 工作区推出面向代理协作的文档、表格和幻灯片，并提供汽车、能源等行业目录；Molecule.one 与 Google 用自动实验室在约一个月内验证了一条有商业价值的化学反应。与此同时，Anthropic 推迟下一代模型预训练以加强安全，Google 和 Apple 也分别更新了训练数据控制与 Siri 的新闻来源。",
+  "excerpt": "AWS Quick 推出可与代理共同编辑的文档和表格，自动实验室完成一轮化学发现，Anthropic 推迟下一代模型训练以加强安全。",
+  "tags": [
+    "AWS",
+    "Anthropic",
+    "工业应用",
+    "Agent",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "AWS Quick 推出文档表格幻灯片",
+      "summary": "AWS 于 11 月 30 日宣布，为 AWS Quick 新增 Quick Docs、Quick Sheets 和 Quick Slides。这三款文档、表格和幻灯片按代理优先的方式设计，并可连接实时数据；代理能在文件里更新内容、回复评论并留下可追踪的修改。Quick Docs 已在亚马逊内部每月被超过 15 万名员工使用，预览将于 12 月对客户开放；Quick Sheets 和 Quick Slides 计划于 2027 年 1 月进入预览。AWS 同时上线面向汽车、油气和电力等七个行业的目录预览。",
+      "insight": "对已经在用文档和表格协作的团队，这意味着代理可以直接在文件里改稿并注明数据来源，而不只是在聊天窗口给建议；行业目录对能源和汽车等场景更有针对性，但 Docs 目前仍是预览，Sheets 和 Slides 还要等到明年 1 月。",
+      "source": "AWS",
+      "source_title": "AWS Quick: One AI workspace for work, starting on your PC",
+      "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
+    },
+    {
+      "title": "Anthropic 推迟下一代模型训练",
+      "summary": "Anthropic 首席执行官 Dario Amodei 于 11 月 30 日发表文章称，公司决定把下一代模型的预训练至少推迟六周，从 11 月延至明年 1 月，以便提高模型权重的安全防护和对齐质量；如果到 1 月仍不满意，还会继续延长。文章还说，这是主动采取的措施，并非因为已经发生安全事件。作为实验，Anthropic 还将在每个推进能力边界的模型训练完成后的前 14 天内，不把它用于提升后续模型能力的研究。近几个月公司已把数十名技术人员调到对齐与安全岗位，并正在再调动 100 多人。",
+      "insight": "对使用 Claude 的团队，近期更需关注已有模型的发布节奏和误用分类等安全能力，而不是把下一代模型纳入近期计划；这也说明，即使是领先实验室，安全工作也会直接占用训练档期。",
+      "source": "Dario Amodei",
+      "source_title": "We Must Pace the Frontier, Part 2",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+    },
+    {
+      "title": "自动实验室一个月验证新反应",
+      "summary": "据 TechCrunch 11 月 30 日报道，Molecule.one 与 Google 把 Gemini 4 Argon 和 Molecule.one 的 Maria 平台接入自动实验室，从 10 月 2 日起探索一条一锅法碳-碳键生成反应。模型在三天内提出设想和实验计划，并规划了 384 组高通量实验；人类化学家在发现两种起始试剂不相容后调整了方案。自动系统在 96 次尝试中成功 37 次，最后一轮 7 次一锅法实验中有 6 次得到目标变化。到 11 月 1 日，结果显示该反应可适用于较广泛的起始化合物。",
+      "insight": "这更接近“模型出题、机器人做实验、人来把关”的分工，而不是完全无人值守；对材料或工艺研发来说，瓶颈仍在实验室流程是否按模型用户来设计，以及人是否及时复核异常结果。",
+      "source": "TechCrunch",
+      "source_title": "New AI-driven chemistry discovery points the way to ‘alien science’",
+      "url": "https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/"
+    },
+    {
+      "title": "西门子工厂试用人形机器人",
+      "summary": "PIA Automation 11 月 30 日宣布，正在与 Siemens 合作，在德国安贝格工厂做概念验证，把合资伙伴 AGIBOT 的人形机器人 I-Bot 2.0 接入继电器生产中此前由人工完成的物料补给。机器人提起装有接插件触点和塑料壳体的料箱，搬运数米后倒入供料机构，再返回工位；完整循环目前分配 6 分钟，项目优先保证过程稳定和可用。下一步计划把机器人直接接到产线控制系统，按物料需求信号自动启停，目标是在 2027 年上半年达到工业部署就绪。",
+      "insight": "当前演示的是搬运和供料，而不是精细装配；对人形机器人进工厂来说，更关键的是能否接到现有产线控制信号，以及视觉和编程能否从“一台一调”变成可复制。",
+      "source": "PIA Automation",
+      "source_title": "PIA Automation Tests AI-Powered Humanoid Robotics in Real-World Manufacturing with Siemens",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3411898/0/en/pia-automation-tests-ai-powered-humanoid-robotics-in-real-world-manufacturing-with-siemens.html"
+    },
+    {
+      "title": "Google 搜索历史可单独退出训练",
+      "summary": "Google 于 11 月 30 日宣布，将新增一项针对 Search Services History 的模型训练控制。用户可以继续开启搜索服务历史，同时选择不把今后在搜索服务中的活动用于训练生成式 AI 模型；覆盖范围包括 Google Search、Maps 和 Shopping。该设置将在未来数月内向全球逐步推出，用户可在 Search Services History 页面查看和管理这项控制。",
+      "insight": "官方明确这项控制只作用于今后的活动，而且是全球分批上线，因此目前不一定能在所有账号里立刻看到。",
+      "source": "Google",
+      "source_title": "Opt out of AI training for Google Search history",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+    },
+    {
+      "title": "Apple 为 Siri 接入新闻来源",
+      "summary": "Apple 11 月 30 日宣布，与一批新闻机构达成商业合作，把其过往和实时报道纳入 Siri AI 的广泛世界知识，以便回答时提供更及时、准确的信息。首批合作方包括 Associated Press、BBC、CNN、The Guardian、The Washington Post 等国际媒体，以及部分地方报纸，后续还会增加出版机构。当用户向 Siri AI 询问信息时，回答会附上来源链接，方便跳转到出版方平台阅读。Siri AI 目前仍处于测试阶段，需在支持 Apple Intelligence 的设备上使用。",
+      "insight": "把回答连到原文，有助于核对出处；不过 Siri AI 仍是测试版，接入新闻源并不等于它已经可以当作正式的资讯工具来用。",
+      "source": "Apple",
+      "source_title": "Apple partners with news organizations to expand access to news content in Siri AI responses",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    }
+  ]
+}
