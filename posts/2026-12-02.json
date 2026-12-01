@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "headline": "Amazon 发布开源权重模型 Ergo",
+  "intro": "今天的焦点是开源权重模型和代理治理。Amazon 发布了面向软件工程与代理任务的开源权重模型 Ergo，AWS 同时推出预览服务 Greenlight，把业务规则变成可在代理外部强制执行的确定性约束。NVIDIA 更新了决策、机器人和工业车辆方面的开源模型，OpenAI 把网络安全模型接入 Amazon Bedrock，Google DeepMind 则开源了用于预测细胞对治疗反应的 CellGemma。",
+  "excerpt": "Amazon 发布开源权重模型 Ergo，AWS 推出代理规则服务 Greenlight，此外还有开源产业模型、网络安全模型和细胞反应预测模型。",
+  "tags": [
+    "开源",
+    "Agent",
+    "AWS",
+    "NVIDIA",
+    "生物AI"
+  ],
+  "items": [
+    {
+      "title": "Amazon 发布开源权重模型 Ergo",
+      "summary": "Amazon 于 12 月 1 日发布开源权重模型 Ergo，面向企业代理和软件开发。模型总参数量为 1.1 万亿，上下文窗口为 100 万 token；在 Amazon Bedrock 的 Trainium3 上，输出速度超过每秒 400 个 token，输入和输出价格分别为每百万 token 1 美元和 3 美元。官方称它在所报告的七项编码基准上均位列美国开源权重模型第一，并可按 Amazon Ergo Open-Weights License 微调、商用或通过 SGLang、vLLM 自行部署。",
+      "insight": "团队可以在自有环境或 Bedrock 上使用同一套面向编码和长任务的模型，并按许可微调；不过官方给出的高吞吐主要是在 Trainium3 上测得的，自建部署的速度要以实际硬件为准。",
+      "source": "Amazon",
+      "source_title": "Introducing Amazon Ergo: A fast, cost-effective open-weights model",
+      "url": "https://www.aboutamazon.com/amazon-ergo"
+    },
+    {
+      "title": "AWS 发布代理治理预览服务",
+      "summary": "AWS 于 12 月 1 日宣布自动推理服务 AWS Greenlight 进入预览。用户可用自然语言定义代理必须遵守的规则，服务将其转化为确定性规则，并放到代理之外执行：官方说明会把规则部署到开源沙箱 Strands Box 和 Amazon Bedrock AgentCore Gateway，在动作执行前检查并拦截违规操作。它还可根据制度和运行记录起草规则供人审核，并可作为 Kiro 的 power，或作为 Claude Code 与 Codex 的插件使用，目前在美国、欧洲和亚太的部分区域提供。",
+      "insight": "对要把代理用在退款、工单等有明确制度的场景，可以把规则放在代理之外强制执行，而不是只靠模型自己遵守；该服务目前仍是预览，而且只在部分区域开放。",
+      "source": "Amazon",
+      "source_title": "AWS Greenlight lets organizations trust AI agents with their most complex work",
+      "url": "https://www.aboutamazon.com/news/aws/aws-greenlight-automated-reasoning-ai-agents"
+    },
+    {
+      "title": "NVIDIA 更新开源决策与机器人模型",
+      "summary": "NVIDIA 于 12 月 1 日在华盛顿的 GTC 上公布新的开源模型。参数量 80 亿的 Nemotron 3.5 Decision 是该系列首个决策模型，计划 12 月中旬发布，可用于分类工单、选择工具，以及判断是否把任务升级给更大模型或人工，并支持用自有样例做后训练。Alpamayo 2 Edge 现已提供，面向工业车辆、人形机器人和四足机器人，机器人版本计划于本周推出；GR00T 2 可从人类示范中学习灵巧操作，早期访问即将开放。Nemotron 4 Super 则计划于 2027 年初推出。",
+      "insight": "决策小模型适合做路由和升级判断，工业车辆和机器人模型也更强调本地部署；但 Nemotron 3.5 Decision 要到 12 月中旬，GR00T 2 目前还只是即将开放的早期访问。",
+      "source": "NVIDIA",
+      "source_title": "NVIDIA Open Models Advance Frontier for Enterprises and Industries",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
+    },
+    {
+      "title": "Claude 托管代理进入预览",
+      "summary": "AWS 于 12 月 1 日宣布 Claude Managed Agents for Amazon Bedrock 进入预览。该服务由 AWS 运营、由 Anthropic 针对 Claude 构建，可用于搭建会规划、编写并运行代码、调用工具并处理多步骤长任务的自主代理。工具和代码在客户自己的 AWS 账号中运行，访问由 IAM 控制，并可用 CloudTrail 和 CloudWatch 审计。服务在北美、南美、欧洲和亚太的 14 个区域提供，托管代理本身不另收费，只需支付所用模型和资源费用。",
+      "insight": "适合想在现有 AWS 账号和审计体系里运行长任务 Claude 代理的团队；它目前仍是预览服务，使用还要受 Anthropic 在 Bedrock 上的条款约束。",
+      "source": "AWS",
+      "source_title": "Claude Managed Agents for Amazon Bedrock is now available in preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-managed-agents-amazon-bedrock-preview/"
+    },
+    {
+      "title": "OpenAI 安全模型接入 Bedrock",
+      "summary": "OpenAI 于 12 月 1 日宣布扩大与 AWS 的合作。符合条件的客户可通过 Daybreak Red 使用 GPT-6 Cyber，通过 Daybreak Blue 使用 GPT-6 Sol 和 GPT-6 Luna，用于发现可被利用的缺陷并测试防护；GPT-6.2 Cyber 即将登陆 Bedrock。Bedrock Managed Agents for OpenAI 已公开预览。JPMorgan Chase 正用这些 Cyber 模型做红队演练和渗透测试，是否修改仍由该行安全团队决定。",
+      "insight": "安全团队可以在已有的 AWS 环境里用这些模型做漏洞发现和验证，但修复和合并仍需由人决定；GPT-6.2 Cyber 也尚未上线。",
+      "source": "OpenAI",
+      "source_title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/"
+    },
+    {
+      "title": "Google 开源细胞反应模型",
+      "summary": "Google DeepMind 于 12 月 1 日发布开源基础模型 CellGemma，用于预测细胞对候选治疗的反应。官方称其可在单张较新的工作站 GPU 上运行，训练数据覆盖超过 5.64 亿个细胞状态，并以 Apache 2.0 许可发布。合作验证中，它在近 2 万个基因和 1.5 万种药物上做了超过 100 万次虚拟模拟；若干优先药物提高了甲状腺癌细胞的 GPNMB 表达，预处理后再与靶向该抗原的人类 CAR T 细胞共培养可清除肿瘤细胞，而仅用 CAR T 则不能。官方称之为实验室概念验证。",
+      "insight": "制药或生物实验室可以先在本地做虚拟筛选，再进入实验验证；目前公开的是概念验证，还不能把它当成已经可用于临床的选药工具。",
+      "source": "Google DeepMind",
+      "source_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/"
+    }
+  ]
+}
