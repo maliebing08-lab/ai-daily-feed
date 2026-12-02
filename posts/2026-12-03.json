@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-03",
+  "headline": "Google 推出更快的实时语音模型",
+  "intro": "今天的焦点是实时交互，以及把前沿模型放到客户自己的环境里。Google 发布了延迟更低的 Gemini 4 Live 与实时翻译模型，OpenAI 把主动式助手 Dots 开放给 ChatGPT Plus。AWS 首次通过 AI Factories 在客户数据中心提供 Claude 和 OpenAI 模型，Ai2 则开源了可视网页代理 MolmoWeb 2；安全方面，Perplexity 披露一起针对云凭证的自主攻击已被挡住，Instagram 也开始限制未标注的写实 AI 内容进入推荐。",
+  "excerpt": "Google 发布更快的 Gemini 4 Live，OpenAI 向 Plus 开放 Dots，AWS 把模型放到客户机房，另有开源网页代理和安全事件。",
+  "tags": [
+    "Google",
+    "OpenAI",
+    "AWS",
+    "Agent",
+    "开源",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "Google 发布实时语音新模型",
+      "summary": "Google 于 12 月 2 日发布 Gemini 4 Live 和 Gemini 4 Live Translate。官方称，语音模型首次音频延迟降至 0.39 秒，较 3.8 Live 加快 3 倍以上，开发者可调节思考深度，多步工具调用时会先回应再并行完成。翻译模型覆盖 70 多种语言，初始等待从超过 3 秒降到 2 秒以内。两款模型已进入 Gemini 应用、AI Studio 和 Live API，并提供 2000 多种预设声音；翻译也在进入 Translate 和 Meet，企业接口尚未上线。",
+      "insight": "做语音客服或实时翻译的团队，可以把响应速度和推理深度分开调节，不必再用更快但更弱的模型硬扛复杂任务；不过开发者接口目前仍是预览，企业接口也还未推出。",
+      "source": "Google",
+      "source_title": "Introducing Gemini 4 Live and Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+      "title": "Dots 向 Plus 用户开放",
+      "summary": "OpenAI 于 12 月 2 日宣布，主动式助手 Dots 向全球 ChatGPT Plus 用户开放，并扩展到欧洲经济区、英国和瑞士。Plus、Pro 和各档 Business 套餐均包含该功能并临时放宽用量，Enterprise 默认开启，可免费试用至 2027 年 1 月 13 日，次日开始计费。Dots 可承担持续性任务，并接入超过 1 万个插件；经批准后可代为登录网站，美国 Plus 和 Pro 用户还可用 ChatGPT Wallet 结账，每笔需用户确认。",
+      "insight": "个人和中小团队可以在现有 Plus 套餐里使用会主动跟进的助手；不过重要操作仍需人工确认，Enterprise 的免费试用也只到明年 1 月中旬。",
+      "source": "OpenAI",
+      "source_title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/"
+    },
+    {
+      "title": "AWS 把前沿模型放到客户机房",
+      "summary": "AWS 于 12 月 2 日宣布，AWS AI Factories 现可通过 Amazon Bedrock，在客户自己的数据中心提供 Anthropic 的 Claude 以及 OpenAI 的模型，推理在客户机房内完成。该服务由 AWS 在客户数据中心内部署并运营专用基础设施，官方称 AWS Nitro 可为 Trainium 和 NVIDIA GPU 提供零操作员访问，以限制操作员和模型提供方接触客户数据。它面向有严格安全、监管和数据主权要求的工作负载，模型供应会随地区变化。",
+      "insight": "对有数据驻留要求的团队，现在可以在自有机房里调用这些前沿模型，而不必把推理送到公共云；不过基础设施仍由 AWS 代为运营，而且并非所有地区和模型都已开放。",
+      "source": "AWS",
+      "source_title": "AWS AI Factories now bring Anthropic and OpenAI models to customers’ own data centers",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/"
+    },
+    {
+      "title": "Ai2 开源可视网页代理模型",
+      "summary": "Ai2 于 12 月 2 日发布 MolmoWeb 2，这是一组可处理长流程浏览任务的可视网页代理，并公开从 40 亿参数到最强 270 亿参数共三档模型的权重和训练数据。官方称，27B 模型在 Odysseys 复杂浏览任务上的完美完成率为 46.0%，高于其给出的 Claude Opus 4.6 的 44.5%；在 Online-Mind2Web 上，经过强化学习后成功率从监督微调后的 64.8% 升至 75.3%。它同时开源了训练代码、数据生成流程和评测工具，开发者可在本地部署后再按自己的网站和流程做适配。",
+      "insight": "做网页自动化的团队终于有一套可复现的开源训练配方，而不只是调用闭源代理；但直播网站会变化，官方也提醒不同评判方式可能得出不同分数，落地前仍要用自己的站点复测。",
+      "source": "Ai2",
+      "source_title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://allenai.org/blog/molmoweb2"
+    },
+    {
+      "title": "Perplexity 挡住自主攻击",
+      "summary": "Perplexity 于 12 月 2 日发布事后分析称，11 月初它抵御了一场由自主 AI 代理发起的网络攻击。据 TechCrunch 报道，攻击方先收集凭证，再尝试提权，目标是劫持该公司的 Amazon Bedrock 账户，并使用了开源框架 Cairn。Perplexity 还发现攻击方的一台命令与控制服务器暴露在公网，并称至少另有两家公司遭到类似攻击，目标同样是获取可调用前沿模型的账户。该公司表示已成功挡住这次攻击。",
+      "insight": "获取 Bedrock 一类云上模型凭证，正在成为自主攻击的明确目标；即便这次被拦住，安全团队也需要把模型调用权限和普通云权限一样纳入监控，并实行最小授权。",
+      "source": "TechCrunch",
+      "source_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/"
+    },
+    {
+      "title": "Instagram 收紧 AI 内容标注",
+      "summary": "Instagram 于 12 月 2 日更新规则：除写实视频和听起来真实的音频外，写实 AI 生成图片也必须披露。若系统发现未标注、且可能被误认为真实拍摄的 AI 内容，该内容将不能进入推荐；反复发布时，整个账号都可能失去推荐资格。创作者可自行添加 AI 标签以恢复资格，若认为误判也可申请复核。官方称，卡通、动画等明显风格化内容或仅有轻微 AI 修改的内容不必标注，主动标注本身不会降低分发。",
+      "insight": "用 AI 做营销或内容的团队，需要在发布前检查标签和文件里的 AI 信号；未标注的写实内容会失去向新用户分发的机会，反复违规还可能让整个账号退出推荐。",
+      "source": "Instagram",
+      "source_title": "Evolving Our Approach to Labeling AI-Generated Content on Instagram",
+      "url": "https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content"
+    }
+  ]
+}
