@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "headline": "Google 开源医疗模型 MedGemma 2",
+  "intro": "今天的重点是开源模型和代理基础设施。Google 发布了面向医疗开发者的开源模型 MedGemma 2，可在医院服务器或离线设备上调用病历和指南；Microsoft 推出更快的语音转写模型 MAI Transcribe 2.5。Salesforce 为代理提供独立身份和共享业务记忆，Intuit 与 OpenAI 则开源了跨服务安全评审工具 NightFalcon；工业侧，3M 计划把 AWS Quick 推广到 3 万名员工。",
+  "excerpt": "Google 发布可离线运行的开源医疗模型 MedGemma 2，Microsoft 推出更快的转写模型，另有代理身份基础设施、开源安全评审工具和工业落地。",
+  "tags": [
+    "Google",
+    "开源",
+    "Microsoft",
+    "Salesforce",
+    "安全",
+    "工业应用"
+  ],
+  "items": [
+    {
+      "title": "Google 发布开源医疗模型",
+      "summary": "Google 于 12 月 3 日发布开源医疗模型 MedGemma 2，基于 Gemma 4 构建。它新增原生工具调用和来源锚定能力，可查询 FHIR 电子病历、生成用于计算临床评分的代码，并引用医院指南或文献中的段落供核对。模型提供两档规模：26B 混合专家模型在推理时只激活 40 亿参数，适合服务器和本地部署；E4B 面向手机、平板和笔记本，可完全离线运行。该模型已在 Hugging Face 提供，Google Cloud 客户也可在 Gemini 平台部署。官方强调，相关应用需在临床人员监督下使用。",
+      "insight": "对有数据驻留要求的医疗或科研团队，可以把模型放到自己的服务器或离线设备上，再按本院指南做适配；但这是开发者工具，不能当成已经可以自动诊疗的系统来用。",
+      "source": "Google",
+      "source_title": "Introducing MedGemma 2: our most advanced open model for healthcare",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"
+    },
+    {
+      "title": "Microsoft 发布更快的转写模型",
+      "summary": "Microsoft 于 12 月 3 日发布语音转写模型 MAI Transcribe 2.5。官方称，它支持 65 种语言和自动语种检测，单次请求最多可提供 1 万个关键词，以便写对药品名、产品目录或客户姓名等专有名词；在先前支持的 60 种语言上，相对上一版词错误率下降 23%，复杂会议中的说话人错误率下降 66%。一小时音频可在 6 秒内转写完成，定价为每小时音频 0.10 美元。该模型已在 Microsoft Foundry、OpenRouter、Microsoft Labs 和 Vercel 上线。",
+      "insight": "适合做会议记录、呼叫中心质检或术语较多的行业转写；不过官方给出的速度和准确率多来自基准测试和内部测量，落地前仍应用自己的录音复测。",
+      "source": "Microsoft",
+      "source_title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/"
+    },
+    {
+      "title": "Salesforce 为代理提供独立身份",
+      "summary": "Salesforce 于 12 月 3 日宣布推出 Agent Identity 和 Agent Memory。后者现已可用，基于 Data 360 提供共享、受治理的业务与客户记忆，可通过 API、SDK 和 MCP 接入 Claude、ChatGPT、Copilot 和 Gemini。前者与 Scoped Access 将于 12 月 8 日提供，可为代理分配独立身份和权限，代表员工操作时不超过该员工权限。代表组织行事的能力预计 2027 年初推出。官方内部基准称，任务成功率提高 32%，成本节省提高 22%。",
+      "insight": "这对要在多个平台上同时运行代理的团队更有用，可以把权限和客户上下文放到统一的基础设施里；不过区域可用性可能不同，代表组织行事的能力也还要等到明年。",
+      "source": "Salesforce",
+      "source_title": "Salesforce Gives AI Agents Their Own Identity and a Shared Understanding of the Business",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+    },
+    {
+      "title": "Intuit 开源跨服务安全评审工具",
+      "summary": "Intuit 于 12 月 3 日宣布，与 OpenAI 网络安全团队共同开发的 NightFalcon 已开源。这是一套安全评审工具，由多个专门代理协同工作：先为跨服务的业务工作流建立代码图，再发现并评分潜在问题，随后通过对抗式讨论质疑部分发现，并输出带有证据、复现步骤和修复建议的报告。官方称，在已关闭的发现中，87% 被确认为真实漏洞并已修复，其余为误报。它提供面向 Codex、Claude Code 和 Cursor 的配置说明，可用于发布前审代码，也可用于审查已部署应用对应的源码版本。",
+      "insight": "适合检查报销、审批这类跨多个服务的规则是否被绕过；官方也提醒，基于大模型的评审可能漏报或误报，发现仍需由了解系统的工程师复核，并且只能用于有权评估的代码。",
+      "source": "Intuit",
+      "source_title": "Open-sourcing NightFalcon: Intuit’s context-aware security harness",
+      "url": "https://www.intuit.com/blog/innovative-thinking/tech-innovation/nightfalcon-context-aware-security-review/"
+    },
+    {
+      "title": "3M 将向 3 万员工推广 Quick",
+      "summary": "3M 于 12 月 3 日宣布扩大与 AWS 的合作，将把 AWS Quick 推广到 3 万名员工，并指定 AWS 为其战略性代理式 AI 提供商，以及企业 IT 和 SAP 的首选云厂商。3M 正在 Amazon Bedrock 上建设企业 AI 平台并统一数据基础，用于优化运营、销售和供应链。官方称，Quick 已帮助销售代表通过定制工作流节省每周数小时；今年 6 月上线的 Ask 3M，则让工业客户的工程师用自然语言描述设计问题，并从胶粘剂、胶带和安全产品目录中获得基于已核实文档的建议。",
+      "insight": "这是把办公代理和面向客户的技术问答，用到制造企业的销售和选型场景；不过这则新闻主要是合作与推广计划，尚未给出更具体的产线指标。",
+      "source": "3M",
+      "source_title": "3M expands its collaboration with AWS to scale enterprise AI",
+      "url": "https://news.3m.com/2026-12-03-3M-expands-its-collaboration-with-AWS-to-scale-enterprise-AI"
+    },
+    {
+      "title": "LangSmith 推出代理改进目标",
+      "summary": "LangChain 于 12 月 3 日宣布，为其持续改进代理的 LangSmith Engine 推出 Engine Goals。用户可用自然语言描述更高层的目标，例如“提高支持工单一次性解决率”或“让更多拉取请求被合并”，也可在 LangSmith 中或通过 Slack 消息创建目标。Engine 会据此帮助确定如何衡量进展，围绕该目标调查生产环境中的运行记录，并提出改进建议，同时跟踪团队改动后的效果。",
+      "insight": "对已经把代理接到真实业务结果上的团队，可以把改进工作从翻阅大量轨迹，变成按业务目标持续跟进；它依赖已有的生产数据，仍需要人来决定是否采纳建议。",
+      "source": "LangChain",
+      "source_title": "Toward goal-oriented agent improvement with LangSmith Engine",
+      "url": "https://www.langchain.com/blog/goal-oriented-agent-improvement-langsmith-engine"
+    },
+    {
+      "title": "Google Labs 推出游戏创作画布",
+      "summary": "Google Labs 于 12 月 3 日推出实验性游戏创作画布 Pillowfort，基于 Gemini 4 模型系列，用于制作和导出可玩的 2D 与 3D 游戏。创作者可以从想法、上传的草图或改造已有作品开始，也可在运行中的画面上直接圈选、涂改或添加批注。作品可生成托管链接供他人试玩或再创作，也可导出为 ZIP。官方称，上传内容不会用于训练模型。该实验已先向美国、印度、日本、墨西哥、尼日利亚、巴基斯坦和菲律宾的 18 岁以上用户开放，其他地区可加入等候名单；发布到 Playground 将在未来数月内推出。",
+      "insight": "它更适合做原型和共同改稿，而不是替代完整的游戏引擎；目前仍是 Labs 实验，可用地区也有限。",
+      "source": "Google",
+      "source_title": "Create 2D and 3D games with Google Labs' Pillowfort",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"
+    }
+  ]
+}
