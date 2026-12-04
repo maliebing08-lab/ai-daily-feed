@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-05",
+  "headline": "阿里开源多模态模型 Qwen4",
+  "intro": "今天的重点是可本地部署的开源模型，以及把权限从人挪到代理上的基础设施。阿里通义团队发布了 Qwen4 系列首个开源权重模型 Qwen4-35B-A3B；AWS 为代理和工作负载提供独立身份，并开源面向本地编程代理的 Credential Daemon。工业侧，Multiverse Computing 把机器人模型压到可上边缘板卡；NVIDIA 则公开了把开源模型吞吐最高提高约一倍的 NIM 调优结果。",
+  "excerpt": "阿里开源多模态 MoE 模型 Qwen4，AWS 推出代理身份与本地凭证守护，另有边缘机器人模型、NIM 调优和安卓 GUI 代理。",
+  "tags": [
+    "开源",
+    "Qwen",
+    "AWS",
+    "Agent",
+    "机器人",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "阿里开源多模态模型 Qwen4",
+      "summary": "阿里通义团队于 12 月 4 日在 Hugging Face 发布 Qwen4 系列首个开源权重模型 Qwen4-35B-A3B，采用 Apache-2.0 许可。它是原生多模态混合专家模型，主参数约 350 亿、每 token 约激活 38 亿参数，另含约 205 亿层间 n-gram 嵌入，支持文本、图像和视频输入，原生上下文 100 万 token。官方与 Hugging Face、vLLM、SGLang、llama.cpp 等提供了当日可用支持，并提供 BF16、FP8、GGUF 等版本。",
+      "insight": "适合要在单卡或边缘侧跑长文档、多模态代理的团队；量化后约可放入 24 GB 显存，但官方基准多为自评，落地前应用自己的任务复测。",
+      "source": "Hugging Face",
+      "source_title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4"
+    },
+    {
+      "title": "AWS 为代理提供独立身份",
+      "summary": "AWS 于 12 月 4 日宣布，IAM agent and workload identity 进入预览。可为每个工作负载或 AI 代理分配唯一身份，由 AWS STS 在签发短期凭证前核验工作负载事实；组织可集中管理身份命名，并在策略中按工作负载标识做访问控制，CloudTrail 也会记录该标识。预览目前支持 Amazon EKS、Amazon Bedrock AgentCore Runtime 和 AgentCore Gateway；对非 AWS 服务，工作负载可出示 JWT 或 X.509 证书。",
+      "insight": "适合要给多个代理分别授权、审计的团队，用“它是谁”替代长期密钥；目前仍是预览，且只覆盖部分运行时。",
+      "source": "AWS",
+      "source_title": "AWS IAM now gives each AI agent and workload its own identity (preview)",
+      "url": "https://aws.amazon.com/blogs/security/aws-iam-now-gives-each-ai-agent-and-workload-its-own-identity-preview/"
+    },
+    {
+      "title": "边缘机器人模型 Ash 发布",
+      "summary": "Multiverse Computing 于 12 月 4 日在 Hugging Face 发布 Ash-Droid 和 Ash-Libero。二者基于 Physical Intelligence 的开源视觉—语言—动作模型 π0.5，经 CompactifAI 压缩后参数量约减 58%–60%，权重约 3 GB。官方自测中多项公开基准高于原版，延迟约降 40%–50%；原版在 8 GB Jetson Orin Nano Super 上默认精度装不下，Ash 则可运行，并可配合 openpi 或 LeRobot。",
+      "insight": "对要把操作策略放到机载电脑、不能依赖云端低延迟的产线或巡检机器人更有用；分数来自发布方自测，换硬件和任务后仍需复现。",
+      "source": "Hugging Face",
+      "source_title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "title": "NVIDIA 公开 NIM 调优吞吐提升",
+      "summary": "NVIDIA 于 12 月 4 日介绍，面向开源模型的 NIM 微服务经自动调优后，在 Blackwell 和 Hopper GPU 上相对默认开源推理引擎，单 GPU 输出 token 吞吐最高可达约 2 倍。调优在保持权重、精度、GPU 拓扑和上下文长度不变的前提下，调整 KV cache 精度、批处理、CUDA Graph 和推测解码等；对 37 个开源模型的几何平均提升约为 1.39 倍。官方还与 vLLM、SGLang 社区共享服务配方，并开放 AIPerf 等基准工具。",
+      "insight": "推理团队可以把“新开源模型上线后的性能摸索”部分自动化，但仍需按自己的延迟和并发目标选 profile，不同架构收益差别较大。",
+      "source": "NVIDIA",
+      "source_title": "How NVIDIA NIM Tuning Delivers 2x Throughput for Open Models",
+      "url": "https://developer.nvidia.com/blog/how-nvidia-nim-tuning-delivers-2x-throughput-for-open-models/"
+    },
+    {
+      "title": "AWS 开源本地凭证守护进程",
+      "summary": "AWS 于 12 月 4 日宣布开源 AWS Credential Daemon（credsd），并在 AWS CLI 中提供预览集成，面向本机 CLI、本地 AI 编程代理和 Strands Box。它把访问密钥、SSO 令牌和会话缓存从 ~/.aws/ 明文文件，改为由硬件支持的本地凭证保管，以降低代理在同一用户身份下直接继承开发者全部权限、或因提示注入读走磁盘凭证的风险。官方称，传统按文件权限隔离已不足以区分“人在终端操作”和“代理以同一 uid 运行”。",
+      "insight": "在笔记本上跑编程代理的团队，可以把云权限收回到按次签发，而不是让代理长期拿着可复用会话；该能力目前仍是预览，需确认本机硬件与 CLI 版本是否支持。",
+      "source": "AWS",
+      "source_title": "Introducing AWS Credential Daemon",
+      "url": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/"
+    },
+    {
+      "title": "微软开源安卓 GUI 代理模型",
+      "summary": "微软于 12 月 4 日在 Hugging Face 发布 Sico-GUI 系列，共 0.8B、2B、4B、9B 四档多模态安卓 GUI 代理模型。模型读取截图与任务描述，输出 tap、type、scroll、navigate、answer 等结构化动作以端到端完成任务；以 Qwen3.5 为基座，经七轮数据—模型共进化微调，权重以 MIT 许可发布（仍受基座模型许可约束）。官方在 AndroidWorld 的 116 项任务上报告了任务成功率，并公开了方法论文。",
+      "insight": "做手机端自动化或 GUI 代理评测的团队，终于有一套可本地部署、按应用状态图迭代数据的开源配方；实际成功率仍取决于应用界面是否稳定。",
+      "source": "Hugging Face",
+      "source_title": "Sico-GUI-9B",
+      "url": "https://huggingface.co/microsoft/Sico-GUI-9B"
+    },
+    {
+      "title": "OpenAI 向加州政府开放工具",
+      "summary": "OpenAI 于 12 月 4 日宣布与加利福尼亚州达成全州协议，向该州及地方政府工作人员开放 AI 工具。符合条件的机构可使用 ChatGPT Enterprise，免收按用户计的平台月费，用量享五折，且无最低席位或消费承诺。官方称，该协议属于 OneGov 2.0 的一部分，可用于审阅复杂文件、管理预算和减少例行行政工作；机构需按州内采购说明申请。",
+      "insight": "这是把企业级助手规模化铺到政府办事场景的落地协议；具体能节省多少时间，仍取决于各机构自己的流程与人工复核安排。",
+      "source": "OpenAI",
+      "source_title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government"
+    }
+  ]
+}
