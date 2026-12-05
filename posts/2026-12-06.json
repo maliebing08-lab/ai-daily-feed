@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "headline": "未发布模型发现现有加密弱点",
+  "intro": "今天的焦点是安全和开源工具。OpenAI 与 Anthropic 发表联合声明，称在测试未发布模型时分别发现了现行互联网加密中一些原本就存在的数学弱点，并支持加快迁移到不受影响的 NIST 后量子标准。Nature 报道了 OpenAI 关于光滑四维 Poincaré 猜想的宣称，结果仍待独立验证。开源方面，Ai2 发布了把美国天气预报细化到 100 米网格的研究模型 Vernier。",
+  "excerpt": "OpenAI 与 Anthropic 称未发布模型发现现有加密数学弱点，但并非即时公开威胁；另有数学宣称、开源天气预报模型和外部知识方法。",
+  "tags": [
+    "安全",
+    "OpenAI",
+    "Anthropic",
+    "开源",
+    "Ai2"
+  ],
+  "items": [
+    {
+      "title": "两家实验室发现加密数学弱点",
+      "summary": "OpenAI 与 Anthropic 于 12 月 5 日发表联合声明称，近几个月在测试未发布模型时，双方分别发现了保护互联网的部分加密中的弱点。声明说，这些弱点存在于底层数学中、并非新产生，不影响 NIST 的后量子标准，也不构成对公众的即时威胁。两家公司已向美国政府报告，并将自身系统的迁移计划提前到 2027 年上半年，关键系统更早完成；同时限制相关发现的访问，加强对最强模型的安全措施，并表示不会公布方法和确切发现时间。",
+      "insight": "对要保护生产系统和远程接入的团队，这是把后量子迁移提上日程的信号，而不是立即更换现网加密的警报；具体弱点范围尚未公开，仍需等待标准机构的后续安排。",
+      "source": "OpenAI",
+      "source_title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+    },
+    {
+      "title": "OpenAI 宣称证伪四维光滑猜想",
+      "summary": "Nature 于 12 月 5 日报道，OpenAI 在 12 月 4 日公布了六篇手稿，称其模型构造出无穷多种“奇异”四维球面，从而宣称光滑四维 Poincaré 猜想不成立。该刊写道，结果尚未经过独立验证；汉堡大学的 Paul Wedrich 表示刚开始审阅细节，并称他的理解是其中一种构造似乎已被翻译成形式化证明语言 Lean。斯坦福大学的 Ciprian Manolescu 表示感到兴奋，部分因为证明用到了一些新想法，并建立在他自己的工作之上。",
+      "insight": "这是一项仍待同行核验的数学宣称，还不能当成已经定论的定理来用；若后续被确认，也更说明要把模型输出交给独立检查，而不是直接采信实验室自己的声明。",
+      "source": "Nature",
+      "source_title": "OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI",
+      "url": "https://www.nature.com/articles/d41586-026-03994-0"
+    },
+    {
+      "title": "Ai2 开源百米级天气预报模型",
+      "summary": "Ai2 于 12 月 5 日发布研究模型 Vernier，把 NOAA 的 3 公里 HRRR 预报细化成 100 米分辨率的 2 米气温、2 米露点和 10 米风场，时效 1 至 48 小时，覆盖美国本土及邻近的加拿大、墨西哥地区。发布包含 Vernier-Det（1.29 亿参数）和集合预报模型 Vernier-Prob（1.42 亿参数）。官方测试中，Vernier-Prob 集合平均的风速平均绝对误差为 0.67 米/秒，低于 HRRR 的 1.91 米/秒。官方强调这是研究模型，不能替代正式预报和预警。",
+      "insight": "做农业或城市热岛研究的团队，可以把粗网格预报拉到更细的地表尺度；但许可面向研究和教育用途，且不得在未经独立验证时用于航空、应急等安全关键决策。",
+      "source": "Hugging Face",
+      "source_title": "Vernier",
+      "url": "https://huggingface.co/allenai/vernier"
+    },
+    {
+      "title": "外部知识库提升问答准确率",
+      "summary": "SeaWolf-AI 于 12 月 5 日在 Hugging Face 撰文介绍 ColdWeight：在不改动权重、不做微调的前提下，把知识放在外部存储，在提问时再提供给模型。作者用开源的 Darwin-35B，在 MultiLoKo 韩语开发集（250 题）上，闭卷 Exact-Match 为 20.0，接入该流水线后为 56.0；若直接给出正确支持事实，则可到 94.8。文章明确说，流水线本身是专有的、并未公开，56.0 是系统结果，不能当成裸模型榜单分数来复现。",
+      "insight": "对要在内网维护手册或工艺知识的团队，把事实做成可编辑的证据库往往比反复训练更可控；不过在无法复现检索部分之前，不能直接照搬其分数。",
+      "source": "Hugging Face",
+      "source_title": "Stop Baking Facts into Weights: ColdWeight Takes a 35B Model from 20 to 56 Without Training",
+      "url": "https://huggingface.co/blog/SeaWolf-AI/stop-baking-facts-into-weights-coldweight-takes-a"
+    },
+    {
+      "title": "Pebble 戒指可把语音交给代理",
+      "summary": "TechCrunch 于 12 月 5 日发表对 Pebble Index 01 戒指的实测。这款售价 75 美元的设备只有录音按钮和麦克风，按住即可口述笔记，也可说“Remind me”或“Create an event”来设提醒和日历；笔记可送到 Index、Notion 或 Obsidian。它没有充电触点，官方称可支持 12 到 15 小时录音；靠近手机时自动传输，离线最多可保存五分钟录音。进阶用户可通过 MCP Sandbox、webhook 和插件，把转写交给 ChatGPT、Claude 等代理。",
+      "insight": "适合只想快速记一嘴、再交给现有笔记或代理处理的人；它不做健康监测，这篇报道也是对已在售设备的实测，而不是当天的新品发布。",
+      "source": "TechCrunch",
+      "source_title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/"
+    }
+  ]
+}
