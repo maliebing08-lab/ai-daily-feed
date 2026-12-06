@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "headline": "Nadella 谈按任务匹配模型成本",
+  "intro": "今天的焦点是如何把模型用在真正值回票价的地方。Microsoft 首席执行官 Satya Nadella 发表文章，主张不要把最强模型用在每一项任务上，而要按任务的价值来匹配智力和成本，并提到 Unilever 在贸易索赔处理中，用调优后的开源权重模型达到了与前沿模型相当的效果。与此同时，韩国宣布将资助大学生使用付费生成式 AI，vibe-coding 平台 Anything 则关停了应用搭建服务。",
+  "excerpt": "Nadella 撰文主张按任务匹配模型成本；韩国将资助大学生使用付费生成式 AI，vibe-coding 公司 Anything 宣布关停应用搭建服务。",
+  "tags": [
+    "Microsoft",
+    "Agent",
+    "开发者工具",
+    "政策",
+    "Apple"
+  ],
+  "items": [
+    {
+      "title": "Nadella 谈按任务匹配模型成本",
+      "summary": "Microsoft 首席执行官 Satya Nadella 于 12 月 6 日发表文章《The Two Frontiers of Intelligence》，把工作分成建造智力和用智力创造价值两条战线。他提出，关键不是能给一项任务叠加多少智力，而是这项任务值多少智力。文中举例说，决策引擎可在毫秒级、以更低成本完成有限选项的判断。他还写道，Unilever 与 Microsoft 团队合作处理贸易索赔时，先用前沿模型建立基准，再调优开源权重模型，在同一基准上达到相当效果，同时成本更低，并可保留对底层知识产权的控制。",
+      "insight": "对要在工厂或办公流程里落地模型的团队，这是一个提醒：先写清可验证的业务结果，再按难度把任务分流，而不是默认每次都上最新、最贵的模型。",
+      "source": "Satya Nadella",
+      "source_title": "The Two Frontiers of Intelligence",
+      "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/"
+    },
+    {
+      "title": "韩国将资助大学生使用付费 AI",
+      "summary": "据韩联社 12 月 6 日报道，韩国教育部周日宣布，将于明年 3 月启动一项计划，为大学生免费提供生成式人工智能付费服务的使用权。政府拟在明年向高校提供约 200 亿韩元（约 1510 万美元）用于订阅支持，学校也需负担部分费用。教育部称，目的是避免学生因经济条件不同而在学习、研究和就业所需的 AI 工具上出现差距。教育部近日的调查显示，全国有 167 所大学表示有意参加；部里还计划向资源更有限的高校（例如首都圈以外的小型私立大学）提供更高补贴，以减轻其负担。",
+      "insight": "这是把付费模型当成教学和研究的基础工具来普及，而不只是实验室里的可选项；具体能用上哪些服务，报道并未列出。",
+      "source": "Yonhap",
+      "source_title": "Gov't to provide free access to paid versions of generative AI services for university students",
+      "url": "https://en.yna.co.kr/view/AEN20261206001500315"
+    },
+    {
+      "title": "Anything 关停应用搭建服务",
+      "summary": "TechCrunch 于 12 月 6 日报道，vibe-coding 创业公司 Anything 正在关停应用搭建服务。公司在周末邮件中通知用户，将于 12 月 11 日关闭应用编辑器，并于 2027 年 1 月 4 日停止托管，届时平台上的应用将下线。用户可在 3 月 4 日前导出或迁移项目，否则代码、数据库和其他资产将被永久删除。Anything 建议用户迁到竞争对手 Replit。代理平台 Skydive 也将在 1 月 4 日结束现有服务。公司称将转向新方向，不再做 AI 应用搭建工具，但未说明原因。",
+      "insight": "用自然语言生成应用的赛道仍然拥挤，平台突然停运会把迁移和数据导出变成用户的紧急事项；选择这类工具时，要把可导出的代码和数据放在自己能控制的地方。",
+      "source": "TechCrunch",
+      "source_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    },
+    {
+      "title": "苹果内部讨论为代理开设应用商店",
+      "summary": "The Verge 于 12 月 6 日援引 Bloomberg 报道称，Apple 内部正在讨论为 AI 代理建立类似 App Store 的分发机制。一种设想是，用户下载某款 iPhone 应用时，也会自动安装与之配套的代理，供 Siri 调用，类似于今天的 iMessage 扩展。报道认为，这能让公司在不完全放弃现有应用商店模式的前提下适配代理时代，但记者 Mark Gurman 称之为一种“legacy approach to software”。这仍是内部讨论，并非已经公布的产品计划。",
+      "insight": "如果最终沿这条路走，第三方服务更可能以“应用附带代理”的方式进入 Siri，而不是各自另建一套入口；目前还没有时间表，不宜当成即将上线的功能。",
+      "source": "The Verge",
+      "source_title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+    },
+    {
+      "title": "Pangram 负责人称检测器并非无误",
+      "summary": "TechCrunch 于 12 月 6 日报道，AI 文本检测工具 Pangram 的首席执行官 Max Spero 在 X 上提醒，不要把它当成永不出错的工具。他称，公司对“完全不用 AI 撰写的文本会被判为 100% 人类写作”较有把握，但完全由 AI 生成的文本未必总得到 100% 的 AI 分数；在人机混改的文本上仍有很大改进空间。一名作者的文章被提示可能含有 AI 写作，他否认直接使用模型输出，但承认写前曾与 Sol 6.2 讨论。Spero 认为工具可能因此高估了全文的 AI 比例。",
+      "insight": "把检测分数当成录用、发表或评奖的唯一依据风险很高，尤其是人机协作改写的文稿；更稳妥的做法是把它当作需要人工复核的线索，而不是最终裁决。",
+      "source": "TechCrunch",
+      "source_title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/"
+    }
+  ]
+}
