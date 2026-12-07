@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "headline": "多家巨头发起代理上下文互通倡议",
+  "intro": "今天的重点是让用户在不同 AI 代理之间带走积累的上下文，以及按每一轮任务调度模型。OpenAI、Nvidia、Microsoft 和 Notion 发布 Interoperable Context 公开信，承诺扩展跨代理复用技能和知识库的标准。GitHub 则让 Copilot Fusion 在所有 Copilot 方案可用。开源方面，Cohere 发布 Transcribe 2 语音模型。",
+  "excerpt": "多家巨头发起代理上下文互通倡议；GitHub 推出逐轮调度模型的 Copilot Fusion，Cohere 开源语音模型 Transcribe 2。",
+  "tags": [
+    "Agent",
+    "开发者工具",
+    "开源",
+    "GitHub",
+    "Cohere"
+  ],
+  "items": [
+    {
+      "title": "四家公司发起代理上下文互通倡议",
+      "summary": "The Verge 于 12 月 7 日报道，OpenAI、Nvidia、Microsoft 和 Notion 支持名为 Interoperable Context 的倡议，让不同平台的 AI 代理共享技能、插件和指令。公开信举例，可互通的上下文包括多代理共用的知识库，以及一个代理生成、另一个代理可使用的文档。它把 MCP、AGENTS.md、Agent Skills 和 Agent Plugins 视为已有基础，并称这些只是开始；对话历史、记忆和个性化可以继续留在各自平台内。",
+      "insight": "对同时使用多个代理的团队，换工具时不必重新整理技能和知识库；目前仍是一份承诺和工作组邀请，还没有新的统一规范落地。",
+      "source": "The Verge",
+      "source_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+    },
+    {
+      "title": "GitHub 推出 Copilot Fusion",
+      "summary": "GitHub 于 12 月 7 日宣布，Copilot Fusion 已在所有 Copilot 方案正式可用。用户选择 Standard、High 或 Max 三档投入，系统再针对每一轮任务决定用哪些模型、采用哪种工作流以及推理强度。GitHub 援引 Artificial Analysis 的编码代理指数称，Copilot Fusion Max 在 17 个代理中排名第一，每任务成本 4.13 美元，比 Claude Code 搭配 Claude Opus 5.5（max）的 12.61 美元约低 67%。",
+      "insight": "在长时间、结果可验证的编码任务上，按轮次分流模型有机会兼顾质量和成本；这些分数来自特定基准，落地前仍要结合自己的任务类型评估。",
+      "source": "GitHub",
+      "source_title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    },
+    {
+      "title": "Cohere 开源 Transcribe 2 语音模型",
+      "summary": "Cohere 于 12 月 7 日发布开放权重语音识别模型 Transcribe 2（20 亿参数）和 Transcribe 2 Nano（4.5 亿参数），采用 Apache 2.0 许可，支持包括中文普通话在内的 14 种语言。两款模型新增逐词时间戳和自动语种检测，可输出保留口语填充词的逐字稿或清洁稿。官方称，Transcribe 2 在 Open ASR Leaderboard 七个公开英语数据集上的词错误率为 4.39%，比 2026 年 3 月的上一版低 1.87 个百分点。",
+      "insight": "想在本地或边缘设备做听写、语音记录的团队，可用更小的 Nano 控制部署成本；榜单分数来自发布方，放到噪声较大的现场仍需用自己的录音验证。",
+      "source": "Cohere",
+      "source_title": "Introducing Transcribe 2 — the new frontier for open-weight speech recognition",
+      "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+      "title": "Hugging Face 介绍代理框架适配器",
+      "summary": "Hugging Face 于 12 月 7 日发文介绍 harness adapter：保持基座权重不变，用 TRL 的异步 GRPO 训练一小套 LoRA，让开放权重模型更熟练地使用某个代理框架的工具。文中以 Inkling 2 Mini 为例，为 Pi、Hermes Agent、Codex CLI 等六个框架训练了适配器。在 Terminal-Bench 2.1 的 89 项任务、每题三次尝试、单次一小时限制下，Pi 适配器至少成功一次的比例为 70.8%，基座模型为 56.2%。",
+      "insight": "如果团队已固定使用某个编程代理框架，可以只训练适配器，而不必重训整个模型；文章也提醒，时间限制和运行环境会明显影响这类对比。",
+      "source": "Hugging Face",
+      "source_title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all"
+    },
+    {
+      "title": "Ling-3.2-flash 开放权重放出",
+      "summary": "inclusionAI 于 12 月 7 日在 Hugging Face 放出 Ling-3.2-flash 的开放权重，许可为 MIT。这是原生多模态混合专家模型，总参数约 5600 亿、每个 token 激活约 250 亿，支持文本、图像和视频输入，上下文窗口为 100 万 token。模型卡称，它在 DeepSWE 上解决了 72.1% 的多步骤工程任务，高于前代 Ling-3.1-flash-1019 的 59.7%。",
+      "insight": "适合有多卡服务器、希望自行部署大参数多模态模型的团队；仓库中的检查点已是 FP8 格式，体积仍然很大，不适合单卡或边缘设备。",
+      "source": "Hugging Face",
+      "source_title": "inclusionAI/Ling-3.2-flash",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.2-flash"
+    },
+    {
+      "title": "用强化学习训练数据库查询代理",
+      "summary": "AWS 于 12 月 7 日介绍与 Phylo 的合作：用 Amazon Bedrock AgentCore 的强化学习工具包，训练两个基于 Qwen3.6-27B 的生物医学数据库代理，分别通过 GraphQL 查询 Open Targets、用 DuckDB SQL 查询 GWAS Catalog，并封装成 MCP 工具。在 138 道评测题上，强化学习把数据库代理的准确率从 47.8% 提高到 73.2%；文章还称，把数据库任务交给这些代理后，前沿模型的 token 用量减少了 75%。",
+      "insight": "对流程固定、需要反复查库的场景，可把查询交给专门训练的较小模型，让更大的模型负责规划和综合；数字来自生物医学基准，迁移前需要重新评估。",
+      "source": "AWS",
+      "source_title": "Optimize biomedical database agents on AgentCore with reinforcement learning",
+      "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+    }
+  ]
+}
