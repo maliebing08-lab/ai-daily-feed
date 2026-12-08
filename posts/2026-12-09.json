@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "headline": "Google 新图像模型支持分层编辑",
+  "intro": "今天的重点是更精细的图像编辑和更低成本的轻量模型。Google 发布 Nano Banana 3，可只修改图中单个物体，或把平面图拆成图层；Meta 推出 Muse Ember 1.1，称每项任务成本约为上一代一半。工业方面，ASMPT 为 SMT 产线加入 AI 助手。安全方面，Anthropic 限制用 Claude 研究破解通用加密，Microsoft 呼吁美国国会通过 AI 安全立法。",
+  "excerpt": "Google 发布可分层编辑的 Nano Banana 3，Meta 推出更省成本的 Muse Ember 1.1，ASMPT 产线新增 AI 助手",
+  "tags": [
+    "Google",
+    "图像生成",
+    "Meta",
+    "工业 AI",
+    "开发者工具",
+    "AI 安全"
+  ],
+  "items": [
+    {
+      "title": "Google 发布 Nano Banana 3 图像模型",
+      "summary": "Google 于 12 月 8 日发布图像模型 Nano Banana 3。用户可通过点选、涂画或文字描述选中图中单个物体并只修改它，也可把平面图拆成背景、物体和文字等图层，被遮挡部分会自动补全。模型还支持按十六进制色值上色、透明背景，在 API 或 Google Flow 中可输出带可编辑文字的 SVG。它自 12 月 8 日起在全球陆续上线 Gemini 应用、搜索、Flow 以及 Adobe 等合作工具。",
+      "insight": "以往改一处细节常常要整张重画，按物体和图层编辑更接近设计师现有的工作方式；不同产品开放的功能不完全一样，接入前要确认。",
+      "source": "Google",
+      "source_title": "Nano Banana 3 brings precise creative control to your images",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
+    },
+    {
+      "title": "Meta 推出更省成本的 Muse Ember 1.1",
+      "summary": "Meta 于 12 月 8 日发布轻量多模态模型 Muse Ember 1.1，称它在代理、编码和多模态任务上比上一代更强，每项任务成本约为上一代的一半。新架构让长上下文带来的成本增长明显变小：256K token 上下文下每生成一个 token 的成本，约等于上一代在 48K 时的水平。缓存输入读取降价 50%，新输入和输出降价 30%，并取消长上下文加价。12 月 15 日前免费。",
+      "insight": "对代理里反复调用的子任务，按任务成本比较模型更有意义；这些数字来自发布方，放到自己的流程里仍要实测。",
+      "source": "Meta",
+      "source_title": "Muse Ember 1.1: Pushing the Intelligence-Efficiency Frontier",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1"
+    },
+    {
+      "title": "DataGrip 推出 VS Code 扩展供代理查库",
+      "summary": "JetBrains 于 12 月 8 日推出 DataGrip for VS Code 抢先体验版，为 AI 代理提供专门的 MCP 工具和数据库技能，可连接 40 多种关系型和 NoSQL 数据库，包括 PostgreSQL、MySQL、Oracle、SQL Server、MongoDB 等。代理可创建和测试连接、查看表结构、按真实结构编写并运行 SQL。扩展在代理和数据库之间加了一层权限控制，对读取结构、读取数据、写入数据和修改结构四类操作，可分别设为允许、需审批或禁止。",
+      "insight": "做上位机或数据系统的开发者，可让代理按真实库结构写 SQL，同时用审批限制它改动数据；官方说明权限检查目前较基础，敏感库仍建议用受限的专用账号。",
+      "source": "JetBrains",
+      "source_title": "DataGrip Comes to VS Code: Database Tools for You and Your AI Agents",
+      "url": "https://blog.jetbrains.com/datagrip/2026/12/08/datagrip-comes-to-vs-code-database-tools-for-you-and-your-ai-agents/"
+    },
+    {
+      "title": "ASMPT 为 SMT 产线加入 AI 助手",
+      "summary": "ASMPT 于 12 月 8 日宣布，在 WORKS Optimization 应用中新增 AI 助手。该应用会汇总 SMT 产线上锡膏印刷、SPI 检测、贴片和 AOI 检测的过程与质量数据并跨工序关联；AI 助手在此基础上用统计分析和模式识别寻找异常，指出可能的根本原因，并向工艺和质量工程师给出纠正建议。在贴片工序中，它目前只提供建议，由操作人员确认后执行。",
+      "insight": "这是把跨工序数据关联和根因分析交给 AI 的产线质量场景，但贴片环节仍由人决定是否执行建议，适合先作为辅助分析工具试用。",
+      "source": "Electronics Media",
+      "source_title": "ASMPT adds AI-powered process optimization to its WORKS Optimization application",
+      "url": "https://www.electronicsmedia.info/2026/12/08/asmpt-works-optimization-ai-assistant/"
+    },
+    {
+      "title": "Anthropic 限制 Claude 研究破解加密",
+      "summary": "Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新使用政策：禁止用 Claude 开发破解广泛使用的加密的新方法或改进方法，或求解其安全性所依赖的数学问题，包括针对现行标准算法、其后量子替代方案和安全通信协议设计的攻击。新防护已在 Claude Opus 5.5、Fable 5.2 和 Mythos 5.2 上生效。公司说明，改动无意限制在应用中加入加密或查找加密代码缺陷，但也可能误拦部分新加密方案设计和数论研究。",
+      "insight": "继此前 OpenAI 与 Anthropic 披露未发布模型发现加密弱点后，这是 Anthropic 在产品层面的后续收紧；做密码学或数学研究的开发者可能遇到误拦。",
+      "source": "Anthropic",
+      "source_title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+      "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis"
+    },
+    {
+      "title": "Microsoft 呼吁国会通过 AI 安全立法",
+      "summary": "Microsoft 总裁 Brad Smith 于 12 月 8 日在官方博客发文并发布白皮书，呼吁美国国会在 2027 年上半年以两党合作方式通过全面的 AI 安全立法。他提出五个步骤：对最危险的 AI 能力设定法律限制；对先进前沿模型实施包括政府评估在内的安全监管；防止 AI 滥用，包括要求云服务商了解访问 AI 模型的客户；建设应对 AI 事件的社会韧性；加强国际合作。",
+      "insight": "这是政策倡议，不是已生效的法规；若被采纳，前沿模型的上线节奏可能受到影响，依赖这些模型的企业需要留意进展。",
+      "source": "Microsoft",
+      "source_title": "AI safety can't wait—We need bold action now to protect the public",
+      "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/"
+    },
+    {
+      "title": "上海创智学院开源 Nex N3 基座模型",
+      "summary": "上海创智学院于 12 月 8 日开源基座大模型 Nex N3-266B-Base，采用 Apache 2.0 许可。这是混合专家模型，总参数约 2654 亿、每个 token 激活约 138 亿，原生支持 100 万 token 上下文，从零开始在 15.8 万亿 token 上训练。此次同时放出退火前的 Phase3 检查点、筛选后的预训练语料、Tiny-SFT 微调数据和技术报告。模型卡提醒，这是未做对齐的原始基座，不适合直接用于对话。",
+      "insight": "适合有算力、希望从基座开始做后训练或继续预训练的研究团队；总参数规模很大，不适合单卡部署。",
+      "source": "Hugging Face",
+      "source_title": "nex-agi/Nex-N3-266B-Base",
+      "url": "https://huggingface.co/nex-agi/Nex-N3-266B-Base"
+    }
+  ]
+}
