@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-10",
+  "headline": "Google 推出 Gemini 代理",
+  "intro": "今天的重点是把代理放进办公协作和工程设计。Google 在 Workspace 推出 Gemini 代理，并开始预览可单独授权的团队 Minis。OpenAI 介绍与 Mazda 的合作：Astra 在仿真里迭代碰撞吸能件和气动外形。工业方面，Reflection Robotics 发布面向现有工厂机械臂的基础模型 RM-1，Rapidus 公布结合数字孪生与 AI 的半导体制造平台 DREAM。",
+  "excerpt": "Google 推出 Gemini 工作代理与 Minis；Mazda 与 OpenAI 用仿真迭代汽车设计；Reflection 发布电子制造模型。",
+  "tags": [
+    "Google",
+    "Agent",
+    "工业 AI",
+    "开发者工具",
+    "数字孪生"
+  ],
+  "items": [
+    {
+      "title": "Google 推出 Gemini 工作代理",
+      "summary": "Google 于 12 月 9 日在 Workspace 推出 Gemini 代理和专用代理 Minis。用户给出目标后，代理可跨 Gmail、Docs、Sheets、Slides 和 Drive 完成多步工作，并通过 MCP 连接 Jira、Salesforce、Slack 等工具。团队 Minis 有独立账号，默认看不到私人数据，需被授予具体文件夹或群聊。对外发信会先等用户批准。代理自 12 月 9 日起向新的 Business Standard 和 Business Plus 自助客户逐步开放。",
+      "insight": "对要把代理接进办公系统的团队，关键是身份和权限：团队代理有自己的账号，只能看到被分享的内容，对外动作还要人确认。目前是分阶段开放。",
+      "source": "Google Workspace",
+      "source_title": "Welcome to the agentic workspace: introducing the Gemini agent and minis in Google Workspace",
+      "url": "https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace"
+    },
+    {
+      "title": "Mazda 与 OpenAI 用 Astra 做汽车设计",
+      "summary": "OpenAI 于 12 月 9 日介绍与 Mazda 的合作。双方把 Mazda 的设计和仿真规范做成 Codex 技能，让 Astra 在 Siemens NX 中改碰撞吸能盒的形状、用 HyperMesh 划分网格并运行碰撞仿真。经过几十轮迭代，仿真中的吸能盒比矩形坯料多吸收近一倍能量，重量更轻，传递的峰值力相同。在前脸面板上，Astra 约 24 小时测试了几十个外形，局部压力亏损比量产件低 12.8%；但 Mazda 用更高精度的整车仿真发现，整车阻力反而上升。",
+      "insight": "局部指标变好不等于整车变好，工程上仍要用更高精度的仿真复核。这些结果来自仿真，不是实车测试。",
+      "source": "OpenAI",
+      "source_title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "title": "Reflection 发布制造基础模型 RM-1",
+      "summary": "TechCrunch 于 12 月 9 日报道，Reflection Robotics 公布首个机器人基础模型 RM-1，目标是兼容工厂里已有的大量机械臂。联合创始人 Arsalan Mousavian 称，这个基于 transformer 的模型经过一次简短示范，就能学会分拣和紧固等任务。演示中，多台机械臂把 Arduino 电路板放进散热外壳，再用螺丝固定。公司设计了装在机械臂上的相机，称模型可达到亚毫米精度。它正与几家大型制造商合作，把模型放到其产线机器人上。",
+      "insight": "产线经常换订单，缩短机器人上手时间有直接价值。精度和示范效果目前主要来自公司展示，落地前要在自己的工位上验证。",
+      "source": "TechCrunch",
+      "source_title": "Reflection Robotics’ new model aims to one-shot electronics manufacturing",
+      "url": "https://techcrunch.com/2026/12/09/reflection-robotics-new-model-aims-to-one-shot-electronics-manufacturing/"
+    },
+    {
+      "title": "Rapidus 公布半导体制造数字孪生平台",
+      "summary": "Rapidus 于 12 月 9 日在 SEMICON Japan 宣布 Rapidus DREAM（Rapidus Digital Reinvention Engine for Autonomous Manufacturing）。该平台把制造仿真和数字孪生结合起来，用于其 IIM-1 先进逻辑半导体代工厂，在数字孪生中复现制造过程，同时优化客户设计和制造条件，并在虚拟环境中预先验证工厂运营。公司称正在北海道千岁的 IIM-1 建设学习闭环，把产线数据持续送回 AI 和数字孪生模型。",
+      "insight": "这是面向先进逻辑芯片代工的数字孪生方案，强调先在虚拟环境验证再改产线。公告没有给出缩短周期的具体数字。",
+      "source": "Rapidus",
+      "source_title": "Rapidus Unveils Digital Twin Integration Platform",
+      "url": "https://www.rapidus.inc/en/news_topics/information/20261209-2/"
+    },
+    {
+      "title": "AI Ultra 订阅可用于第三方编程代理",
+      "summary": "Google 于 12 月 9 日开始试点：AI Ultra 订阅用户获得单独的月度额度，可在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中使用 Gemini 4，持续到 2027 年 1 月 9 日。额度不影响 Antigravity 等原有用量。可选 Gemini 4 Neon、Carbon、Hydrogen 和 Gemini 3.5 Flash-Lite。连接只授予推理权限，面向个人 Ultra 订阅。",
+      "insight": "已订阅 Ultra、又用第三方编程代理的开发者，可以先试用 Gemini 4。额度和合作应用可能变化，工作代码官方建议改用付费 API 密钥。",
+      "source": "Google",
+      "source_title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "title": "Claude 推出异步工具调用",
+      "summary": "Anthropic 于 12 月 9 日宣布推出 async tools，已在 Messages API 正式可用，并在公开测试中的 Claude Managed Agents 提供。应用可以告诉 Claude 某个工具结果稍后才返回，Claude 不必一直等待，可以先做其他工作。例如测试套件要跑 20 分钟时，可以同时写无关的发布说明，测试结束后再把结果送回。该功能适用于 Claude Opus 4.8 及更新的模型。",
+      "insight": "构建、测试或大批量检索这类耗时调用，不必卡住整段代理流程；前提是同一任务里还有别的工作可做。",
+      "source": "Anthropic",
+      "source_title": "Keep agents working while they wait for tools",
+      "url": "https://claude.com/resources/articles/async-tools"
+    },
+    {
+      "title": "IBM 开源 CUGA 支持定时唤醒代理",
+      "summary": "IBM 于 12 月 9 日在 Hugging Face 介绍开源代理框架 CUGA 的 Events 和 Channels。代理不必等人输入，可由定时计划、外部推送或轮询检查启动，再把结果发到 Discord、Slack、WhatsApp、Telegram 或网页聊天。示例是只读的 GitHub Watcher：每天 9:00 在 Discord 发日报，有新 star 时约一分钟内通知，每 30 分钟检查一次仓库变化。没有变化的检查不调用模型。",
+      "insight": "适合把重复的仓库巡检交给按信号启动的代理，并把结果送到团队已有的聊天工具。示例强调只读，不会评论或合并代码。",
+      "source": "Hugging Face",
+      "source_title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up"
+    }
+  ]
+}
