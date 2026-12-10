@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "headline": "Claude Duet 结束研究预览",
+  "intro": "今天的重点是主动式工作代理和新的语音转写模型。Anthropic 宣布 Claude Duet 结束研究预览，向 150 多个国家和地区的订阅用户开放；Google 发布两款 Gemini 转写模型，分别面向实时语音代理和最长 8 小时的录音。开发者工具方面，GitHub Copilot 在预览中支持用程序串联多次工具调用。工业方面，Assembler AI 推出检查人工工位的 Operator Vision，Comau 参与两项把生成式 AI 用于电池焊接和厂内物流的欧洲研究项目。",
+  "excerpt": "Claude Duet 结束研究预览并开放，Google 发布 Gemini 转写模型，Copilot 支持程序化工具调用，工业侧关注人工工位视觉检测。",
+  "tags": [
+    "Agent",
+    "语音识别",
+    "开发者工具",
+    "工业 AI",
+    "Anthropic",
+    "Google"
+  ],
+  "items": [
+    {
+      "title": "Claude Duet 结束研究预览",
+      "summary": "Anthropic 于 12 月 10 日宣布，主动式工作代理 Claude Duet 结束研究预览。它是独立应用，会在一天中检查已连接的邮件、日历等工具，不等用户开口就接手任务，例如提议客户通话时间、制作幻灯片，并在每天早上发送一份简短汇报。Duet 默认运行在 Claude Opus 5.5 上，在云端有自己的电脑和浏览器。现在在 150 多个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，无需等候名单；欧洲经济区、英国和瑞士暂未开放，Team 方案于 12 月 17 日开启。",
+      "insight": "会主动开工的代理已经从预览进入付费方案，审批规则因此更关键。Anthropic 称它在邮件、日历和文档类工作前的询问次数减少了约三分之一，付款、删除等高风险操作仍设计为先征求同意，但执行定时任务时不一定先询问。",
+      "source": "Anthropic",
+      "source_title": "Work has a new rhythm with Claude Duet",
+      "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
+    },
+    {
+      "title": "Google 发布两款 Gemini 转写模型",
+      "summary": "Google 于 12 月 10 日发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1。前者面向实时流式语音代理和 8kHz 电话线路，支持 88 种语言；后者处理最长 8 小时的预录音频，提供逐词时间戳，在 15 分钟以内的录音中可区分最多 8 位说话人，支持 93 种语言。两款模型都支持在一次请求中加入最多 1000 个自定义术语，开发者和企业客户可在 Google AI Studio 等渠道使用。",
+      "insight": "对电话语音代理和长时间会议记录，自定义术语有助于正确识别产品名、药品名等专有名词。准确率提升来自 Google 引用的外部榜单和自有对比，放到现场噪声环境仍需实测。",
+      "source": "Google",
+      "source_title": "Gemini Transcribe 1: Higher-accuracy AI speech-to-text",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "title": "Assembler AI 推出人工工位视觉系统",
+      "summary": "蒙特利尔的 Assembler AI 于 12 月 10 日发布 Operator Vision，面向产品种类多、换型频繁的制造企业。系统在人工工位上方架设摄像头，记录每个动作并对照作业指导书，发现漏步骤或顺序错误时当场提醒操作员，也可升级通知主管和工程师。公司称它跟踪的是工序而不是员工个人，并会模糊工人面部。产品现已可用，制造商可先做 60 天免费试点。",
+      "insight": "这是把标准作业检查交给计算机视觉的人工装配场景，适合换型频繁、人工时间研究很快过时的产线；实际效果需要用自己工位的数据来验证。",
+      "source": "Newswire",
+      "source_title": "Assembler AI Launches Operator Vision to Help High-Mix Manufacturers Standardize Manual Work",
+      "url": "https://www.newswire.com/newsroom/en/industrial-and-manufacturing/assembler-ai-launches-operator-vision-to-help-high-mix-manufacturers-standar-1550694"
+    },
+    {
+      "title": "Copilot 支持用程序串联工具调用",
+      "summary": "GitHub 于 12 月 10 日宣布，GitHub Copilot CLI、Copilot 应用和 Copilot SDK 可以开启程序化工具调用，目前为公开预览，默认关闭。模型不必在每次工具调用后都回到自身，而是写一段简短的 JavaScript，由 Copilot 通过 run_program 工具运行，用来串联有依赖的调用、循环处理条目、过滤大段输出，只交回最终结果。程序在受限的 JavaScript 环境中本地执行，并仍经过原有的权限确认和沙箱设置。",
+      "insight": "步骤固定、调用次数多的流程可以减少模型往返，缩短时间并减少上下文占用。预览阶段默认关闭，企业方案还受组织的 Copilot 策略约束。",
+      "source": "GitHub",
+      "source_title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/"
+    },
+    {
+      "title": "OpenAI 展示代理分析冷冻电镜数据",
+      "summary": "OpenAI 于 12 月 10 日介绍与 Ligo Biosciences 共建的基准 CryoAnalysisBench，共 100 项任务，覆盖密度图重建、原子模型搭建等环节。GPT-6.2 Astra 能从原始显微电影重建密度图，也能根据给定的密度图和蛋白质序列搭建原子模型。OpenAI 称，在不依赖 RELION、Coot 等专用软件的情况下，它的表现接近或达到专家水平；在三个标准样品上，校正后的半图分辨率与已发布结果相差在 0.1 Å 以内。",
+      "insight": "代理可以自己编写分析代码，并根据中间结果决定下一步，这是科研流程自动化的一个样本。OpenAI 也指出，部分案例中早期判断失误会拖累后续分析，结果来自基准测试，不能直接视为可替代专家。",
+      "source": "OpenAI",
+      "source_title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai/"
+    },
+    {
+      "title": "Databricks 发布 Genie Code CLI",
+      "summary": "Databricks 于 12 月 10 日宣布 Genie Code CLI 正式可用，所有 Databricks 用户都能使用这个面向数据和 AI 工作的本地编码代理。它可以编辑本地文件，也可以在 Databricks 工作区中构建资源、运行查询和命令，例如清理本地文件、上传为 Unity Catalog 表并创建仪表板。它能访问 Databricks 编写的技能和提供组织上下文的 Genie Ontology，使用时不需要单独的模型订阅，可沿用现有的 Genie 费用控制和每月免费额度。",
+      "insight": "已经使用 Databricks 的数据团队，可以在本地终端里让代理同时处理文件和平台资源，并借助组织上下文选对数据表。",
+      "source": "Databricks",
+      "source_title": "Genie Code CLI is Generally Available: A local coding agent for data and AI",
+      "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+    },
+    {
+      "title": "Comau 参与电池焊接与物流 AI 研究项目",
+      "summary": "Comau 于 12 月 10 日宣布参与两项欧盟资助的研究项目 euroFMX 和 GRAIL，两者都关注把先进 AI 用于真实制造流程。在 euroFMX 中，Comau 建设工业试点，分析和优化电池电芯汇流排的激光焊接工艺，并采集数据来训练和验证自主 AI 代理。在 GRAIL 中，它负责柔性厂内物流和自主配套的试点，测试抓取此前未见过的物体，以及在动态工业环境中安全通行。",
+      "insight": "目前是研究和工业试点阶段，还没有公布效果数字。对电池制造和物流自动化团队，值得关注的是它把生成式 AI 放到焊接和配套这些具体工序上做现场验证。",
+      "source": "Comau",
+      "source_title": "Comau advances industrial AI for battery manufacturing and intralogistics, contributing to European research projects",
+      "url": "https://www.comau.com/en/2026/12/10/comau-advances-industrial-ai-for-battery-manufacturing-and-intralogistics/"
+    }
+  ]
+}
