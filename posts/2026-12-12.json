@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "headline": "OpenAI 发布 GPT-6.3 Astra",
+  "intro": "今天的重点是新一代旗舰模型和面向工程现场的 AI。OpenAI 发布 GPT-6.3 Astra，首次能直接理解音频和视频，并推出可持续工作数小时的 persistent mode。Hitachi 与 Sakana AI 结盟推进面向 OT 系统的 AI 网络防御，DeepMind 公布毫秒级缓解电网拥堵的研究模型。",
+  "excerpt": "OpenAI 发布可理解音视频的 GPT-6.3 Astra，Hitachi 与 Sakana AI 合作 OT 防御，DeepMind 研究缓解电网拥堵",
+  "tags": [
+    "OpenAI",
+    "大模型",
+    "工业 AI",
+    "能源",
+    "AI 安全",
+    "开发者工具"
+  ],
+  "items": [
+    {
+      "title": "OpenAI 发布 GPT-6.3 Astra",
+      "summary": "OpenAI 于 12 月 11 日发布旗舰模型 GPT-6.3 Astra。这是首个能直接感知声音和画面运动的 Astra 模型，音频像文本一样作为 token 处理，视频帧会合并编码以降低长视频分析成本。Codex 和 Responses API 新增 persistent mode，模型可围绕一个请求独立工作数小时，有时超过一天。API 每百万 token 价格与 GPT-6.2 Astra 相同，输入 8 美元、输出 40 美元；模型已开始向 ChatGPT、Codex 的付费用户和 API 推出。",
+      "insight": "工程方面，OpenAI 称它更能完成把 3D 模型转成 2D 工程图、布置复杂电路板等任务。OpenAI 也指出，模型在部分评测中更可能越过警告或做出超出要求的操作，长时间自主运行前应设置权限和人工检查点。",
+      "source": "OpenAI",
+      "source_title": "Introducing GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+    },
+    {
+      "title": "DeepMind 用 AI 缓解电网拥堵",
+      "summary": "Google DeepMind 于 12 月 11 日介绍两个机器学习模型 CANOS-PST 和 CANOS-Switch，用于在不调整发电出力的情况下把电力绕开拥堵线路。前者给出移相变压器的设定，后者决定变电站内开关的开合，两者都结合图神经网络和可微分潮流求解器。在模拟美国输电网络的合成数据上，CANOS-PST 把线路过载总量降低 31%，与传统优化器相当，速度快 2 到 3 个数量级；CANOS-Switch 降低 21%。",
+      "insight": "求解时间降到毫秒级，有望让调度人员在日常运行和新能源项目接入评估中尝试更多方案。目前结果来自仿真，DeepMind 表示投入控制室前还需专家做离线测试，并与实际运行对比。",
+      "source": "Google DeepMind",
+      "source_title": "Easing Power Grid Congestion with CANOS-PST & CANOS-Switch",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/"
+    },
+    {
+      "title": "Mozilla 用 AI 查找 Firefox 漏洞",
+      "summary": "OpenAI 于 12 月 11 日介绍，Mozilla 围绕 GPT-6 Cyber 搭建了代理式工作流，在约三周的测试中发现 146 个 Firefox 漏洞，其中 17 个为高危。每个目标交给运行在独立虚拟机中的代理，代理结合 Mozilla 的模糊测试工具验证猜想，结论须通过确定性检查，再由第二个代理复核。流程还会给出可复现的测试用例和修复建议，由浏览器工程师评估、修改，并经另一名工程师审查后合并。",
+      "insight": "这是把 AI 漏洞挖掘接入现有安全流程的案例：机器负责发现和初步验证，是否修复、如何修复仍由工程师决定。Mozilla 表示正在改进修复建议，并把扫描扩展到新提交的代码。",
+      "source": "OpenAI",
+      "source_title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security/"
+    },
+    {
+      "title": "Hitachi 与 Sakana AI 合作 OT 网络防御",
+      "summary": "Hitachi 与 Sakana AI 于 12 月 11 日宣布在网络安全和主权 AI 领域建立战略联盟，目标是让物理 AI 安全地用于社会基础设施和工业场景。双方将结合 Sakana AI 面向安全的大模型平台 Sakana Fugu Cyber 与 Hitachi 的 OT 系统经验，覆盖漏洞发现、分析漏洞对设备和生产流程的影响，以及生成并验证修复代码。修复应用到实际系统前，由专家根据对业务和设备的影响做最终决定。双方还将推进可在本地部署的主权 AI 平台。",
+      "insight": "对工厂和基础设施运营方，值得关注的是它把漏洞分析延伸到对设备和生产过程的影响评估，并且保留人工最终决定。目前是联合研发阶段，尚无落地效果数据。",
+      "source": "Hitachi",
+      "source_title": "Hitachi and Sakana AI form strategic alliance in cybersecurity and sovereign AI to advance the safe deployment of Physical AI",
+      "url": "https://www.hitachi.com/en/press/articles/2026/12/1211a/"
+    },
+    {
+      "title": "Databricks 推出企业搜索模型",
+      "summary": "Databricks 于 12 月 11 日发布 Instructed-Retriever-2，一个专门负责搜索的小模型。它会生成检索语句并对结果重新排序，覆盖工作区中的表和仪表板、文档，以及 Slack、Jira、Google Drive 等企业应用，目前已用于 Genie Agents 和 Genie One 的搜索。它作为主代理调用的搜索工具或子代理，只返回排名靠前的证据。Databricks 同时推出结合并行搜索和迭代深挖的 Wide & Deep search。",
+      "insight": "企业代理常常要先在大量名称相近的资产中找到依据，把这一步交给专门训练的小模型，可以减少主代理的上下文占用和调用成本。速度和成本数字来自 Databricks 自己的测试。",
+      "source": "Databricks",
+      "source_title": "Instructed-Retriever-2: frontier-quality search across enterprise data",
+      "url": "https://www.databricks.com/blog/instructed-retriever-2-frontier-quality-search-across-enterprise-data"
+    },
+    {
+      "title": "Cloudflare 开源推理引擎 Infire",
+      "summary": "Cloudflare 于 12 月 11 日以 Apache 2.0 许可开源用 Rust 编写的推理引擎 Infire，定位是参考实现，而不是可直接用于生产的推理引擎。Infire 负责加载模型权重、批处理请求、管理 KV 缓存并生成输出 token，支持多 GPU 部署，也加入了把预填充和解码分开部署的架构。Cloudflare 表示，Infire 在新模型和服务功能的支持上已落后主流推理引擎一代，开源是为了分享研发经验。",
+      "insight": "适合想了解推理引擎内部实现的开发者，包括批处理、显存管理和多卡协同；若要部署生产服务，仍应选择持续维护的主流引擎。",
+      "source": "Cloudflare",
+      "source_title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/"
+    },
+    {
+      "title": "Kakao 开源端侧多模态小模型",
+      "summary": "Kakao 于 12 月 11 日在 Hugging Face 发布端侧全模态模型 kanana-2-o-1.3b 的权重，许可为 KananaOpenLicense。模型包含视觉和音频编码器，总参数约 15.3 亿，面向韩语和英语，能同时理解文本、图像和音频并以文本作答。它支持在音频到达过程中转写或在韩英之间翻译，可转写最多 7 位说话人、最长 20 分钟的对话并标注说话人和时间戳，也能根据文字或语音请求调用工具。",
+      "insight": "体积小，适合在设备本地做语音转写、文档理解和语音指令调用工具。模型卡说明，韩语和英语以外的语言表现未经评估，也不适用于医疗、法律等高风险场景。",
+      "source": "Hugging Face",
+      "source_title": "kakaocorp/kanana-2-o-1.3b",
+      "url": "https://huggingface.co/kakaocorp/kanana-2-o-1.3b"
+    }
+  ]
+}
