@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-13",
+  "headline": "OpenAI 公开一批数学手稿",
+  "intro": "周末的 AI 应用动态集中在科研、开发者工具和工业现场。OpenAI 在其数学仓库中新增 12 篇由内部模型生成的手稿，涉及 abc 猜想、Schanuel 猜想和扩展黎曼猜想等著名问题，但结果仍待数学界检验。GitHub Copilot 开放决策模型的程序化调用，AMD 介绍用编码代理把 CUDA 项目移植到 ROCm 的工程流程。",
+  "excerpt": "OpenAI 公开 12 篇内部模型生成的数学手稿，Copilot 开放决策模型调用，AMD 介绍用编码代理移植 CUDA 项目到 ROCm 的流程",
+  "tags": [
+    "OpenAI",
+    "开发者工具",
+    "GitHub Copilot",
+    "工程实践",
+    "能源",
+    "开源模型"
+  ],
+  "items": [
+    {
+      "title": "OpenAI 公开一批数学手稿",
+      "summary": "OpenAI 于 12 月 12 日在 GitHub 仓库 openai/math 新增 12 篇数学手稿，称由一个未公开的内部模型生成。内容分为三组：超越数方向的 8 篇涉及 Schanuel 猜想等；丢番图问题方向的 3 篇给出 abc 猜想中整数三元组的显式上界等结果；另有一篇讨论 Dedekind zeta 函数的扩展黎曼猜想，并指出有理数情形即黎曼猜想。",
+      "insight": "OpenAI 在仓库说明中把这些手稿定位为原始研究数据而非成熟论文，并提醒部分未经 Lean 形式化的结果可能有问题。在数学界独立检验之前，不宜把它们当作已被确认的证明。",
+      "source": "OpenAI (GitHub)",
+      "source_title": "openai/math history: December 12, 2026",
+      "url": "https://github.com/openai/math/blob/main/history.md"
+    },
+    {
+      "title": "GitHub Copilot 开放决策模型调用",
+      "summary": "GitHub 于 12 月 12 日宣布，决策模型可在 Copilot SDK 和所有客户端中以程序化方式使用，目前为公开预览，面向所有 Copilot 套餐。决策模型针对结构化的是非、多选和评分问题，一次给出各答案的概率。SDK 通过 decisions.ask 接口一次最多提交 32 个共享上下文的问题，可用模型包括 gpt-6-luna-decisions 和 microsoft-decision-1-1；脚本也可通过 copilot -p 配合 --decision 选项调用。",
+      "insight": "代理和自动化流程常需要快速做分类或路由判断，例如判断工单是否需要升级、选择工具。用专门的决策模型替代完整的一轮对话，结果带概率、便于程序直接处理。这些模型不会出现在交互式模型选择列表中。",
+      "source": "GitHub Changelog",
+      "source_title": "Decision models in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/"
+    },
+    {
+      "title": "Puget Sound Energy 扩展 AI 电网传感器",
+      "summary": "美国华盛顿州的公用事业公司 Puget Sound Energy 正在扩大 Gridscope 设备的部署。这种约 iPad 大小的设备安装在电线杆上约 15 英尺高处，内置传感器测量振动、天气、红外光和线路周围电场等数据，再用 AI 分析并向电网调度人员发出警报，给出具体位置和较准确的原因判断，例如树枝搭线或熔断器故障。两年前的试点部署了 250 台，半年内提供了 23 起潜在扰动的关键信息；目前区域内约有 1,400 台，本月在 Vashon 岛再增加近 650 台，预计年底前西华盛顿地区超过 2,000 台。",
+      "insight": "这是 AI 用于电网状态监测和山火预防的落地案例：传感器提前发现电杆倾斜、异物接触等问题，帮助运维人员更快带上合适的设备到场。公司称设备用于监测电力设施，而不是人员。",
+      "source": "KNKX Public Radio",
+      "source_title": "Puget Sound Energy is using AI sensors to protect the grid and prevent wildfires",
+      "url": "https://www.knkx.org/environment/2026-12-12/puget-sound-energy-ai-sensors-protect-grid-prevent-wildfires"
+    },
+    {
+      "title": "AMD 用编码代理移植 CUDA 项目",
+      "summary": "AMD 在 ROCm 博客介绍 MOAT，用 Claude Code 或 Codex 等编码代理把 CUDA 项目移植为可在 AMD GPU 上运行的 HIP 代码。每个项目依次经过筛选、规划、移植、审查和验证，验证要在真实 AMD GPU 上运行项目自身的测试。截至 11 月 30 日，已完成 127 个移植，向上游提交 119 个拉取请求，其中 38 个已合并，涉及 COLMAP、FAISS 等项目；每个拉取请求交给维护者前都由人工审核。",
+      "insight": "这套流程把代理分工、真机测试和人工把关结合起来，对需要迁移 GPU 代码或评估多厂商硬件的工程团队有参考价值。移植过程中还发现了项目本身、ROCm 和 LLVM 中的一些潜在缺陷。",
+      "source": "AMD ROCm Blogs",
+      "source_title": "MOAT: Porting 100+ CUDA Projects to ROCm with AI Agents",
+      "url": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+    },
+    {
+      "title": "Aleph Alpha 公开研究用小模型",
+      "summary": "Aleph Alpha 于 12 月 12 日发文介绍面向研究的英语和德语混合专家模型 Bienenelfe-Mini，总参数 119 亿、每个 token 激活 6.5 亿，以 Apache 2.0 许可在 Hugging Face 公开基座、监督微调和强化学习后等各阶段检查点及量化版本。默认 FP8 版本约占 12GB 显存，强化学习训练可在单台 8 卡节点上完成。公司表示它原用于在缩小规模上验证 Bienenelfe 的训练方案，不建议用于生产。",
+      "insight": "按训练阶段放出检查点，方便研究者观察监督微调和强化学习分别如何改变模型行为，也适合算力有限的团队做微调实验。性能数字来自 Aleph Alpha 自己的评测。",
+      "source": "Aleph Alpha",
+      "source_title": "Bienenelfe-Mini: A Capable MoE for Research",
+      "url": "https://aleph-alpha.com/en/blog/bienenelfe-mini"
+    }
+  ]
+}
