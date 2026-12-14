@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-15",
+  "headline": "OpenAI发布Skydive操控电脑",
+  "intro": "12 月 14 日，代理直接操作电脑成为焦点：OpenAI 发布可语音操控 Mac 的 Skydive，Google 推出主动式 Gemini agent，DeepSeek 则以 MIT 许可开源增强了电脑操作能力的 V4.1-Flash-1214。工业侧，LG 的机器人 VLA 模型获得 UL 3115 认证。安全方面，攻击者利用 Vite 漏洞窃取 AI 编码工具的登录凭据。",
+  "excerpt": "OpenAI发布语音操控电脑的Skydive，Google推出Gemini agent，DeepSeek开源Flash更新，LG机器人AI获UL 3115认证",
+  "tags": [
+    "Agent",
+    "Computer Use",
+    "开源模型",
+    "工业 AI",
+    "安全",
+    "开发者工具"
+  ],
+  "items": [
+    {
+      "title": "OpenAI 发布 Skydive，可用语音操控电脑",
+      "summary": "OpenAI 于 12 月 14 日发布 Skydive，这是 ChatGPT macOS 桌面应用中的新界面，用户用说话或打字提出要求，它就能查看屏幕并在应用中点击、输入和导航，过程中可以随时纠正或接手。OpenAI 称其速度比 ChatGPT 现有的电脑操作能力快 10 倍以上；在 OSWorld 2.1 测试中，它完成单个任务约需 2 分钟，此前约为 11 分钟，准确率相近。目前面向欧洲经济区、英国和瑞士以外的 Pro 用户，以及全球的 Business Premium 用户开放。",
+      "insight": "电脑操作代理从按步骤等待走向近实时协作，还能在屏幕上叠加标注来教学。目前仅支持 macOS，并消耗现有的 ChatGPT 和 Codex 用量额度。",
+      "source": "OpenAI",
+      "source_title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive"
+    },
+    {
+      "title": "Google 推出主动式 Gemini agent",
+      "summary": "Google 于 12 月 14 日在 Gemini 应用中推出新的 Gemini agent，把问答、计划和后台任务放在同一个连续对话里。它可以整理 Google Calendar 日程、起草 Gmail 回复、在网上比价，并打电话向商家询问信息；每天早上给出一份摘要，白天只在出现紧急邮件、即将产生滞纳金的未付账单或日程冲突时提醒。首批在美国、加拿大、澳大利亚和韩国上线，可免费使用。",
+      "insight": "消费级助手正在从被动回答转向主动跟进，发送消息、完成购买等重要操作仍需用户确认。对做企业助手的开发者，这种提醒策略和确认机制值得参考。",
+      "source": "Google",
+      "source_title": "Meet the new Gemini agent, built to stay steps ahead",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
+    },
+    {
+      "title": "DeepSeek 开源 V4.1-Flash-1214 更新",
+      "summary": "DeepSeek 于 12 月 14 日发布 DeepSeek-V4.1-Flash-1214，已在网页、App 和 API 上线，权重在 Hugging Face 和 ModelScope 公开。新版本通过并行工具调用缩短任务完成时间，并加强了长流程的电脑操作能力，在合适的代理框架和权限下可以读取屏幕、在后台操作电脑。DeepSeek 称其整体表现可与规模数倍于它的开源模型相比，但与领先的闭源模型仍有差距。",
+      "insight": "开源权重让团队可以自行部署具备电脑操作能力的代理模型。VentureBeat 提到该模型总参数量约 7630 亿，自托管需要多卡服务器。",
+      "source": "DeepSeek",
+      "source_title": "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort",
+      "url": "https://api-docs.deepseek.com/news/news261214/"
+    },
+    {
+      "title": "LG 机器人 VLA 模型获 UL 3115 认证",
+      "summary": "LG Electronics 于 12 月 14 日宣布，其视觉-语言-动作（VLA）模型获得 UL Solutions 的 UL 3115 AI 安全认证，LG 称这是首个获得该认证、用于工业机器人的 AI 软件。评估覆盖模型本身及其开发、运维流程，包括数据管理、训练和治理。该模型基于 NVIDIA Isaac GR00T 1.7，认证证据大多来自 LG 田纳西工厂产线上 CLOiD 机器人的初期概念验证。认证针对 VLA 软件，不涉及机器人硬件。",
+      "insight": "工业机器人引入大模型后，安全评估开始覆盖训练数据和治理流程，而不只是硬件。工厂在评估机器人 AI 时，可以参考这类认证所关注的可靠性、风险管理和可追溯证据。",
+      "source": "LG Electronics",
+      "source_title": "LG Electronics Earns World's First UL 3115 Certification for Robot AI Software",
+      "url": "https://www.lg.com/global/newsroom/news/corporate/lg-electronics-earns-world-s-first-ul-3115-certification-for-rob/"
+    },
+    {
+      "title": "攻击者借 Vite 漏洞窃取 AI 编码工具凭据",
+      "summary": "The Hacker News 于 12 月 14 日报道，攻击者正在利用 Vite 的严重漏洞 CVE-2026-140097（CVSS 9.1）投放植入程序，窃取 Claude Code、OpenAI Codex、Antigravity 和 Gemini CLI 等 AI 编码工具的登录凭据和令牌，也会收集 .env 文件及 AWS、Docker、Kubernetes 配置。该漏洞已修复，只有对网络开放的 Vite 开发服务器才会受影响。",
+      "insight": "开发机上的 AI 编码工具凭据已成为攻击目标。对外暴露的开发服务器应及时升级 Vite，并检查是否存在异常的 SSH 密钥和未知配置改动。",
+      "source": "The Hacker News",
+      "source_title": "Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex",
+      "url": "https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html"
+    },
+    {
+      "title": "Copilot 接入 Microsoft 365 业务上下文",
+      "summary": "微软于 12 月 14 日介绍，GitHub Copilot 可以通过 Microsoft IQ 中的 Work IQ，在遵循现有权限的前提下，读取 Microsoft 365 中的需求文档、会议、聊天和决策记录。Work IQ 以远程 MCP 服务器形式提供，配合 GitHub Copilot 的 workiq 插件和专用技能使用。演示中，Copilot 找到 Teams 聊天里的需求说明、界面草图和测试计划，据此生成方案，并用 React 和 TypeScript 写出应用和测试。",
+      "insight": "需求散落在邮件、聊天和文档里时，让编码代理按权限直接读取这些资料，可以减少手工复制粘贴，也让生成的代码更贴近业务要求。",
+      "source": "Microsoft 365 Developer Blog",
+      "source_title": "GitHub Copilot meets Microsoft IQ!",
+      "url": "https://devblogs.microsoft.com/microsoft365dev/github-copilot-meets-microsoft-iq/"
+    }
+  ]
+}
