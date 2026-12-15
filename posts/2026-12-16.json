@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-16",
+  "headline": "Google与NVIDIA发布决策模型",
+  "intro": "12 月 15 日，决策模型成为焦点：Google 发布 Gemini Decision 2，NVIDIA 推出首个决策模型 Nemotron 3.5 Decision 并开放权重。开发者工具方面，GitHub Copilot 支持在云端会话中操作应用和浏览器。工业侧，Honeywell Technologies 与 Borouge International 计划把 AI 控制室系统推广到全球站点。安全方面，The Hacker News 报道疑似 AI 代理利用 Citrix NetScaler 漏洞窃取配置。",
+  "excerpt": "Google发布Gemini Decision 2，NVIDIA推出开源权重决策模型，Copilot支持云端电脑操作，Honeywell推进石化AI控制室",
+  "tags": [
+    "决策模型",
+    "开源模型",
+    "Agent",
+    "开发者工具",
+    "工业 AI",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "Google 发布 Gemini Decision 2",
+      "summary": "Google 于 12 月 15 日发布决策模型 Gemini Decision 2。决策模型不逐字生成文本，而是接收文本、图像、音频、视频或 PDF 以及固定的问题，一次性给出各选项的概率，可在毫秒级对同一输入回答数百个判断题、选择题或评分题。Google 称其在 Artificial Analysis Decision Index 上以 79 分并列第一，比上一代高 13 分，端到端延迟降至 120-170 毫秒，支持最长 256K token 上下文。价格不变，每百万输入 token 0.10 美元。",
+      "insight": "代理在点击前核对屏幕状态、重排检索结果、按规则批量审查长文档，都可以交给这类模型。开发者可在 Google AI Studio 试用，Gemini for business 提供公开预览。",
+      "source": "Google",
+      "source_title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "title": "NVIDIA 推出开源权重决策模型",
+      "summary": "NVIDIA 于 12 月 15 日发布首个决策模型 Nemotron 3.5 Decision，参数量约 80 亿，权重在 Hugging Face 公开，可用 NeMo AutoModel 或 PyTorch 的开源方案在自有数据上继续训练。模型读取给定的证据、问题和选项，直接返回每个选项的概率，不生成文本；提供一次读取即可回答多个问题的快速模式，以及逐题读取的准确模式。NVIDIA 介绍的用途包括判断输入是否为提示注入、选择工具或模型、对工单和文档分类。",
+      "insight": "开源权重意味着可以在本地 GPU 或私有环境部署，适合对数据出域敏感的工业系统。模型卡提醒，其置信度并非经过校准的正确概率，也不能替代专门的安全防护模型。",
+      "source": "NVIDIA Technical Blog",
+      "source_title": "NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    },
+    {
+      "title": "Copilot 可在云端会话中操作电脑",
+      "summary": "GitHub 于 12 月 15 日宣布，GitHub Copilot 的云端会话支持电脑操作。用户可以让 Copilot 在云端运行、测试和调试应用，无需在本机搭建环境。Copilot 能直接操作桌面应用，并使用云端沙箱中预装的浏览器，还可以提供操作过程的截图和视频，便于查看改动的界面效果和运行情况。该功能适用于支持云端会话的 Copilot 入口，包括 GitHub Copilot 应用、Visual Studio Code、github.com 和 GitHub Mobile。",
+      "insight": "编码代理从改代码扩展到自己运行和验证程序，再把截图和录像交回给人检查。对需要图形界面验证的上位机或桌面软件开发，这种云端验证方式值得关注。",
+      "source": "GitHub Changelog",
+      "source_title": "GitHub Copilot now supports computer use in cloud sessions",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+    },
+    {
+      "title": "Honeywell 与 Borouge 推广 AI 控制室",
+      "summary": "Honeywell Technologies 于 12 月 15 日宣布扩大与 Borouge International 的合作，为后者在欧洲、中东和北美的全球站点制定 AI 技术部署路线图。双方将推进 AI 控制室系统 Experion Cognition 的扩展部署，该系统此前已在 Borouge 位于阿布扎比 Ruwais 的工厂完成现场概念验证。它可以识别异常工艺状态，给出建议或自动决策，同时由团队负责监督。合作还包括规模化过程优化、结合数字孪生和仿真的操作员培训平台等。",
+      "insight": "过程工业的 AI 正从单点试点走向跨站点的分阶段推广。对自动化从业者来说，让 AI 给建议或自动决策、由人保持监督，是控制室引入 AI 时需要明确的分工。",
+      "source": "Honeywell Technologies",
+      "source_title": "Honeywell Technologies and Borouge International to deploy AI technologies across global sites",
+      "url": "https://www.honeywell.com/us/en/news/press-releases/2026/12/honeywell-technologies-and-borouge-international-to-deploy-ai-technologies-across-global-sites"
+    },
+    {
+      "title": "Meesho 让 AI 审批低风险代码合并请求",
+      "summary": "OpenAI 于 12 月 15 日介绍，印度电商平台 Meesho 基于 GPT-6.1 Sol 和 Codex SDK 构建了代码审查系统 mReview。多个代理分别检查逻辑错误、安全问题和性能问题，并会阅读改动之外的相关代码；另一个代理逐条核实发现，找不到代码依据的问题不会写进评论。mReview 还会评估每个合并请求的风险，只有被评为低风险且所有评论都已处理时，才会自动批准，其余交给工程师审查。",
+      "insight": "先多报、再由独立代理核实证据，可以减少误报对开发者信任的消耗。把自动批准限定在低风险改动，是让 AI 参与代码审查时比较稳妥的做法。",
+      "source": "OpenAI",
+      "source_title": "How Meesho lets AI clear low-risk pull requests",
+      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex"
+    },
+    {
+      "title": "Ash 在 8 GB Jetson 上驱动真实机械臂",
+      "summary": "Multiverse Computing 于 12 月 15 日在 Hugging Face 博客介绍，其边缘机器人模型 Ash-Droid 在 Jetson Orin Nano Super（8 GB）上运行，控制低成本开源机械臂 SO-101 完成把笔放进杯子、把零食递给人手两项任务。训练数据来自 MuJoCo 仿真、脚本化专家和 NVIDIA Cosmos 重渲染的视频，团队没有在真实机械臂上录制这两项任务的演示。Ash-Droid 有 15.1 亿参数，比原版 π0.5 少 58%，原版无法装入该开发板内存。",
+      "insight": "用仿真和视频生成代替人工遥操作采集数据，再把模型放到机械臂旁的小型边缘设备上运行，降低了部署机器人策略的门槛。文章只展示了一台机械臂上的两项任务，团队仍在测量多次试验的成功率。",
+      "source": "Hugging Face",
+      "source_title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm"
+    },
+    {
+      "title": "疑似 AI 代理利用 Citrix 漏洞窃取配置",
+      "summary": "The Hacker News 于 12 月 15 日报道，据 Defused Cyber 介绍，一个代理式攻击者正在利用 Citrix NetScaler SVM 的严重漏洞 CVE-2026-141110（CVSS 9.4）。该漏洞允许未经认证的攻击者绕过认证，前提是能访问 SVM 管理接口。Defused Cyber 称，单个 AI 渗透测试代理在三个轮换 IP 之间切换，运行了公开的漏洞利用代码，随后用六个小时进行侦察、窃取配置、测试外联、建立反向连接并篡改系统。Citrix 已在上周发布修复版本。",
+      "insight": "AI 代理可以长时间自主完成从利用漏洞到窃取数据的攻击链。使用 NetScaler 的组织应尽快升级，并限制 SVM 管理接口的访问，避免其暴露在不可信网络中。",
+      "source": "The Hacker News",
+      "source_title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
+      "url": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html"
+    }
+  ]
+}
