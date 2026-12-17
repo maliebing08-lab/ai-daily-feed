@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "headline": "Mistral 发布 Mistral 5 开放模型",
+  "intro": "12 月 17 日，Mistral 与 NVIDIA 合作推出 Mistral 5 Nano 和 Flash 两个开放权重模型预览版，主打以更小的体积提供接近前沿的能力。开发者工具方面，PyTorch 发布 2.16，Perplexity 公开研究模型 Hydra 1 Flash 的权重，IBM 更新 Granite Switch 4.1.2。工业侧，GS Caltex 用编码代理协助维护炼化过程的机器学习模型流水线。安全方面，研究人员演示 AI 代理技能中失效的引用可被用来投递恶意软件包。",
+  "excerpt": "Mistral 发布 Mistral 5 开放权重模型，PyTorch 2.16、Hydra 1 Flash 推出，GS Caltex 用代理维护模型流水线",
+  "tags": [
+    "开放权重模型",
+    "Mistral",
+    "开发者工具",
+    "Agent",
+    "工业 AI",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "Mistral 发布 Mistral 5 系列模型",
+      "summary": "Mistral 于 12 月 17 日发布 Mistral 5 系列的两个预览版模型 Mistral 5 Nano 和 Mistral 5 Flash，预训练由 Mistral 与 NVIDIA 团队合作完成，后训练由 Mistral 完成。Nano 总参数 950 亿、激活 70 亿，可在单张 NVIDIA Hopper GPU 上运行；Flash 总参数 4220 亿、激活 240 亿。权重可在 Hugging Face 下载，采用修改版 MIT 的开放权重许可证。",
+      "insight": "模型体积较小，适合希望在自有机房或私有云部署的企业。目前仍是预览版，Mistral 表示后续还会继续改进，选型前宜用自己的任务实测。",
+      "source": "Mistral AI",
+      "source_title": "Mistral 5. Nano and Flash",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "title": "PyTorch 2.16 发布",
+      "summary": "PyTorch 于 12 月 17 日发布 2.16。torch.distributed 新增 Mooncake 传输后端，TCP Store 和 NCCL TCP 可选启用 TLS 加密，旧的 NCCL 后端不再包含在开源构建中。推理服务方面新增基于 Dynamo 的预编译捕获，FSDP2 增加对混合专家模型训练的支持；Apple Silicon 上的注意力等算子改用原生 Metal 内核。",
+      "insight": "分布式训练通信可以加密，推理服务的提前编译路径也更完整，对自建训练和推理平台的团队有实际意义。升级前需确认依赖旧 NCCL 后端的代码是否受影响。",
+      "source": "PyTorch",
+      "source_title": "PyTorch 2.16 Release Blog",
+      "url": "https://pytorch.org/blog/pytorch-2-16-release-blog/"
+    },
+    {
+      "title": "GS Caltex 用代理维护炼化模型流水线",
+      "summary": "AWS 介绍，韩国能源与石化企业 GS Caltex 在 Amazon SageMaker AI 上运行预测炼油和石化过程产品质量与收率的模型。它与 GS Neotek 合作，把重复的代码和部署统一到标准模板和一条 Jenkins 流水线，因项目而异的故障交给 GitLab 问题看板和基于 Claude Code 的代理处理。团队统计，新模型接入流水线的时间从一周降到 11 个项目的中位数 4.3 小时。",
+      "insight": "这个案例把代理的权限边界落实在工具配置和权限设置上，而不是只靠提示词约束。先用模板收敛重复工作，再让代理处理例外，适合模型数量不断增加的工厂数据团队参考。",
+      "source": "AWS Machine Learning Blog",
+      "source_title": "Agent-driven MLOps at GS Caltex with Amazon SageMaker AI, part 2",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agent-driven-mlops-at-gs-caltex-with-amazon-sagemaker-ai-part-2/"
+    },
+    {
+      "title": "IBM 更新 Granite Switch 决策适配器",
+      "summary": "IBM 介绍 Granite Switch 4.1.2 重新训练了 Decision 适配器，可用 vLLM 新支持的接口一次回答多个问题并返回各选项的概率。IBM 内部助手 AskIBM 目前由 Claude Sonnet 5 负责路由；团队把三个适配器组合到单 GPU 运行的模型中，实验室测试中完整一轮的中位耗时为 3.65 秒。查询澄清、幻觉检测等功能还以 MCP 服务器形式提供给其他模型使用。",
+      "insight": "把路由、检查这类固定判断交给本地小模型，可以减少对大模型的调用。IBM 的路由适配器在 1000 个未见过的真实轮次中，有 85% 与 Claude 做出相同的回答或转交判断，替换前仍需评估剩余差异。",
+      "source": "Hugging Face",
+      "source_title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2"
+    },
+    {
+      "title": "Perplexity 公开 Hydra 1 Flash 权重",
+      "summary": "Perplexity 公开了面向网络研究的 Hydra 1 Flash 模型权重和独立运行的协调程序。模型基于 GLM-5.3-Flash，总参数 3210 亿，每个 token 激活 288 个专家中的 8 个，上下文长度为 100 万 token。多个使用同一权重的代理通过共享消息板异步协作，由其中一个代理拆分任务并提交最终答案，代理之间的消息没有接受直接监督。模型卡称，在 Perplexity 自建的 WANDR 测试中，团队从 1 个代理扩展到 4 个时平均奖励从 65.5% 升至 80.6%。",
+      "insight": "权重和协调程序都可自行部署，适合需要批量检索、核对资料的内部研究流程。本地运行需要多卡服务器，第三方报道估计 FP8 精度下约占 328 GB 显存。",
+      "source": "Hugging Face",
+      "source_title": "perplexity-ai/hydra-1-flash",
+      "url": "https://huggingface.co/perplexity-ai/hydra-1-flash"
+    },
+    {
+      "title": "Claude 桌面版可向其他应用语音输入",
+      "summary": "Anthropic 于 12 月 17 日宣布，Claude Desktop 的 quick write 开始在 macOS、Windows 和 Linux（X11）上以测试版推出。开启后按住指定按键说话，整理后的文字会输入到光标所在位置，也可关闭整理以保留原话。受设备策略管理的电脑需管理员开启后才能使用。TechCrunch 报道，Anthropic 表示该功能不存储音频，数据也不用于训练模型。",
+      "insight": "语音输入可以直接落在邮件草稿或其他应用中，适合需要快速记录的场景。企业环境默认关闭、需管理员放行，便于统一管控。",
+      "source": "Claude",
+      "source_title": "Dictate with quick write",
+      "url": "https://claude.com/changelog/dictate-with-quick-write"
+    },
+    {
+      "title": "AI 代理技能中的失效引用可被抢注利用",
+      "summary": "The Hacker News 报道，Bloom Security 提出 skill rotsquatting 风险：AI 代理技能中引用的软件包被删除、仓库改名或域名过期后，攻击者可抢注这些名称。Bloom 注册了一批被引用的未注册包名并发布无害占位软件，称多家企业的 AI 代理下载了这些包。其分析发现 2692 个被技能引用的名称目前任何人都可以注册。",
+      "insight": "技能会被当作可信指令执行，引用一旦失效就可能变成安装攻击者代码的入口。发布或引入技能前，应在干净环境中试运行其中的命令，并锁定具体的包版本、仓库或提交。",
+      "source": "The Hacker News",
+      "source_title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "url": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html"
+    }
+  ]
+}
