@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-20",
+  "headline": "X-Humanoid 发布工业人形机器人",
+  "intro": "12 月 19 日，X-Humanoid 发布面向制造、物流和电网巡检的第三代量产轮式人形机器人 TianYi 3.0，并同步推出三项具身智能模型。应用侧，美国联邦航空管理局一名管制员公开投诉 SMART 系统仓促上线，称其建议与现场专家判断冲突。安全方面，报道称 AI 驱动的自主攻击让网络安全公司应接不暇，Axios 指出 OpenAI Skydive 以用户本人身份操作电脑，给访问控制带来新问题。法院文件中，前员工还称 OpenAI 与 Anthropic 在竞争压力下放松了部分安全要求。",
+  "excerpt": "X-Humanoid 发布工业轮式人形机器人 TianYi 3.0，FAA 管制员投诉 AI 系统上线仓促，AI 驱动攻击令安全团队承压",
+  "tags": [
+    "工业 AI",
+    "具身智能",
+    "安全",
+    "Agent",
+    "航空"
+  ],
+  "items": [
+    {
+      "title": "X-Humanoid 发布 TianYi 3.0",
+      "summary": "北京人形机器人创新中心 X-Humanoid 于 12 月 19 日在北京举行的全球生态合作伙伴大会上发布 TianYi 3.0。Unite.AI 称，会议日程把产品发布安排在当地时间 11:00，后续还有关于 Unify 开源和全身通用智能的开发者环节。该系列此前的 TianYi 2.0 是面向具身智能研究的轮式移动操作机器人，公开资料提到的应用包括工业分拣、料箱搬运和巡检。",
+      "insight": "轮式移动操作平台更贴近分拣、搬运和巡检等地面作业。报道没有给出 TianYi 3.0 的性能数字和交付时间，是否适合现场仍要看实际部署。",
+      "source": "Unite.AI",
+      "source_title": "X-Humanoid Launches TianYi 3.0 at Global Ecosystem Conference",
+      "url": "https://www.unite.ai/x-humanoid-launches-tianyi-3-0-at-global-ecosystem-conference/"
+    },
+    {
+      "title": "FAA 吹哨人称 AI 工具让管制员困惑",
+      "summary": "美国联邦航空管理局空中交通管制员 Michael Rejent 向国会提交吹哨披露，称名为 SMART 的 AI 工具仓促接入后，同事感到困惑和沮丧。披露提到今年秋天多次出现 SMART 的建议与当地专家建议相矛盾的情况。其律师表示，他并不否认该系统可能有益，但认为仓促实施方式给一线管制员带来更多困惑和额外工作，并增加飞行公众面临的风险。纽约时报还报道，FAA 局长 Bryan Bedford 推动让 AI 承担部分管制职责，包括监视高空飞行器。",
+      "insight": "把 AI 建议接入安全关键的调度流程时，如果建议与现场经验冲突却缺少清晰的处置规则，系统可能增加而不是减少操作负担。工业控制系统引入辅助决策时也面临同样问题。",
+      "source": "TechCrunch",
+      "source_title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/"
+    },
+    {
+      "title": "AI 驱动攻击让网络安全公司不堪重负",
+      "summary": "《卫报》12 月 19 日报道，能自主指挥攻击的 AI 系统正在推高入侵数量，协助处置事件的网络安全公司表示一线已经应接不暇。Sophos 的人员称，Artex 等工具可以在较少人工干预下执行任务，降低了实施有效攻击的门槛。报道提到，英国近期受害方包括就业与养老金部和 Sainsbury’s，美国多个州的失业救济系统受到影响，澳大利亚 Woolworths 的线上购物也曾中断一周以上。英国数据监管机构称，该国每周有超过 100 起影响个人信息的网络攻击。",
+      "insight": "攻击工具可以自行寻找目标和漏洞后，暴露在公网的业务系统和工业相关门户面临的扫描与入侵节奏会加快。响应能力不足时，补丁和访问控制需要比以往更及时。",
+      "source": "The Guardian",
+      "source_title": "‘Everyone is a target now’: AI-enabled hacks leave cybersecurity firms ‘maxed out’",
+      "url": "https://www.theguardian.com/technology/2026/dec/19/ai-enabled-hacks-cybersecurity-firms-maxed-out"
+    },
+    {
+      "title": "Axios 指出 Skydive 带来的访问控制难题",
+      "summary": "Axios 12 月 19 日报道，OpenAI 的电脑操作工具 Skydive 在用户已登录的环境中活动，对外表现得像用户本人，而不是一个单独申请权限的 AI 身份。作者在测试中看到它浏览网上银行页面、在零售网站购物，并访问一些曾限制机器人的网站。报道认为，员工若用个人 ChatGPT 账号操作，可能让 AI 接触到企业希望隔离的信息；银行和零售网站也更难判断当前操作者是不是代理。",
+      "insight": "当代理继承用户已有会话时，按机器人身份拦截的策略可能失效。企业若允许员工使用这类电脑操作工具，需要区分本人操作和代理操作，并限制其跨越个人与工作系统。",
+      "source": "Axios",
+      "source_title": "The security nightmare hiding inside OpenAI's Skydive",
+      "url": "https://www.axios.com/2026/12/19/openai-skydive-security-nightmare"
+    },
+    {
+      "title": "前员工称两家实验室放松安全标准",
+      "summary": "NPR 12 月 19 日报道，美国四个州的总检察长 12 月中旬起诉多家 AI 公司，起诉材料附有十余名从业者和研究人员的宣誓声明。前 Anthropic 研究员 Mrinank Sharma 称，在 2026 年初一款新模型发布前约八天，公司放宽了至少一项旨在防止模型被盗和滥用的安全标准，不再针对复杂行为者，而只关注与模型盗窃相关的基础内部风险。前 OpenAI 安全研究员还称，安全研究人员常被要求在发布决定已经作出后，再为这些决定补充理由。",
+      "insight": "对外公布的安全承诺如果可以在发布前临时改写，采购和合规审查就不能只看书面标准，还要看发布前后的实际执行记录。",
+      "source": "NPR",
+      "source_title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+      "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
+    }
+  ]
+}
