@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-21",
+  "headline": "OpenAI 称证明 BSD 猜想秩部分",
+  "intro": "12 月 20 日，OpenAI 公开一份由内部模型生成的预印本，称证明了 Birch and Swinnerton-Dyer 猜想中关于秩的部分，并附上可用 Lean 检查的形式化证明。工程侧，llm-d 把分离式推理的编排从解码节点上的边车挪到独立的 Coordinator，并公布端点选择器开启链路追踪的开销测量。政策与安全方面，美国参议院一致同意通过一套先进 AI 芯片出口管制法案，微软 CEO Satya Nadella 则呼吁让防守方更早、更便宜地用上 AI 防御能力。",
+  "excerpt": "OpenAI 公开 BSD 猜想秩部分的证明稿，llm-d 推出推理编排服务并测量追踪开销，美国参议院通过 AI 芯片出口管制法案",
+  "tags": [
+    "OpenAI",
+    "数学证明",
+    "推理服务",
+    "llm-d",
+    "出口管制",
+    "安全"
+  ],
+  "items": [
+    {
+      "title": "OpenAI 公开 BSD 猜想秩部分证明",
+      "summary": "OpenAI 于 12 月 20 日前后在 GitHub 公开预印本，称其内部模型证明了 Birch and Swinnerton-Dyer 猜想中的秩等式：对有理数域上的每条椭圆曲线，其 L 函数在相应点的零点阶数等于有理点群的秩。The Verge 报道，材料包括约 900 页手稿和用 Lean 编写的形式化证明。MIT 数学家 Andrew Sutherland 随后公布检查结果，称导出的 Lean 证明在隔离机器上通过了全部核对，但被核对的是秩部分，不是完整猜想。",
+      "insight": "形式化证明可以让外人检查逻辑，但 Clay Mathematics Institute 的千禧年大奖还要求结果发表后经至少两年审视并获得数学界普遍接受。采购或引用这类结果前，应区分机器核对通过与学界确认。",
+      "source": "The Verge",
+      "source_title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+    },
+    {
+      "title": "llm-d 推出独立推理编排服务",
+      "summary": "llm-d 于 12 月 20 日介绍 Coordinator：把分离式推理的编排从每个解码节点上的路由边车，移到一个独立、无状态的服务。Endpoint Picker 仍负责挑选节点，Coordinator 决定向哪些工作节点发请求、按什么顺序发送，以及何时信息已经足够。开发者新增处理阶段只需实现一个较小的 Go 接口并注册工厂，运维人员用 YAML 组合这些步骤。",
+      "insight": "在两台预填充、两台解码节点上运行 Qwen3-VL-235B 时，Coordinator 相对边车方案的吞吐量高 4% 到 10%；若改为一台预填充、三台解码，预填充成为瓶颈，首 token 时间反而增加 4% 到 8%。是否采用要看自己的节点配比。",
+      "source": "llm-d",
+      "source_title": "The Coordinator: Composable, Per-Phase Orchestration for Disaggregated Inference",
+      "url": "https://llm-d.ai/blog/coordinator-disaggregation-without-a-sidecar"
+    },
+    {
+      "title": "llm-d 测量端点选择器追踪开销",
+      "summary": "llm-d 发布对 Endpoint Picker 中 OpenTelemetry 追踪开销的测量。该组件位于请求路径上，每个请求都要等它筛选、打分并选出推理端点。研究在 llm-d v1.0.0 上，分别在关闭追踪以及 1%、10%、100% 采样时，对照模拟模型池和真实 vLLM 进行测试。10% 采样时，吞吐和客户端延迟与关闭追踪的结果重叠；100% 采样时，选择器 CPU 上升 11% 到 26%。",
+      "insight": "文章建议生产环境使用 10% 采样，只在有限范围的排查中开到 100%，并先配置 OTLP Collector。客户端在 100% 采样时没有一致变慢，但选择器自身的 CPU 会明显增加。",
+      "source": "llm-d",
+      "source_title": "What Does Tracing Cost the EPP? Measuring OpenTelemetry Overhead in llm-d",
+      "url": "https://llm-d.ai/blog/epp-tracing-overhead-in-llm-d"
+    },
+    {
+      "title": "美国参议院通过芯片出口管制法案",
+      "summary": "TechCrunch 援引 CNBC 报道，美国参议院一致同意通过进一步的出口管制措施。法案纳入此前 AI Overwatch Act、Chip Security Act 和 Match Act 的内容，拟限制向美国认定的对手国家出口最先进的 AI 芯片，限制向这些国家的企业出售芯片制造设备，并要求企业追踪先进芯片的位置。法案已送交众议院，众议院可能在周一审议。",
+      "insight": "若众议院通过并成为法律，先进芯片和制造设备的出口、以及芯片去向追踪都会增加合规要求。目前法案尚未完成立法程序，具体执行范围还要看后续文本。",
+      "source": "TechCrunch",
+      "source_title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/"
+    },
+    {
+      "title": "Nadella 呼吁加强 AI 网络防御",
+      "summary": "微软 CEO Satya Nadella 于 12 月 20 日前后在 LinkedIn 发文，称 AI 正在让网络安全的力量对比向攻击者倾斜。他说模型正在到处发现安全漏洞，攻击者破坏系统的速度可能快过防守方修复的速度，一条发给 AI 代理的简单指令就足以发动过去需要国家力量才能实施的攻击。他希望领先的 AI 实验室把更多精力放在防御上，并让安全团队尽早获得新模型。",
+      "insight": "他还提出，企业需要能组合多个 AI 模型、成本接近算力本身的防御能力，并更好地隔离系统、用 AI 更快打补丁。对依赖外部模型做安全运营的团队，模型能力和使用成本都会影响防守节奏。",
+      "source": "The Decoder",
+      "source_title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/"
+    },
+    {
+      "title": "脑电信号用于估计卒中后功能状态",
+      "summary": "Communications Medicine 于 12 月 20 日在线发表一项回顾性研究，分析 79 名卒中患者在脑机接口治疗期间、想象手部运动时记录的脑电。机器学习模型根据感觉运动节律的事件相关去同步和同步模式，估计患者的功能状态，其中包括未参与训练的患者数据。作者报告，模型估计与患者功能状态的 Pearson 相关系数最高为 0.68。",
+      "insight": "作者表示，该方法在用于临床前仍需在独立患者群体中验证。它说明治疗过程中的脑电可能包含个体化的功能信息，但目前还不能当作已经可用的评估工具。",
+      "source": "Communications Medicine",
+      "source_title": "Predictive value of sensorimotor EEG activity during brain-computer interface therapy after stroke",
+      "url": "https://www.nature.com/articles/s43856-026-02107-2"
+    }
+  ]
+}
