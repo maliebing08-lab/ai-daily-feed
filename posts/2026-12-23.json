@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-23",
+  "headline": "Kimi K3.2 Flash 发布",
+  "intro": "Moonshot AI 于 12 月 22 日发布首个 Flash 系列模型 Kimi K3.2 Flash，主打速度和成本，并针对华为、阿里的国产芯片做了推理优化。应用侧，OpenAI 更新了 ChatGPT for Financial Services，Cognition 和 LM Studio 分别把编程代理 Devin 和 Bionic 带到 iPhone 与 iPad。工业方面，Hyundai WIA 与 CarbonSix 开始联合验证面向多品种、非结构化产线的物理 AI 机器人系统。",
+  "excerpt": "Moonshot 发布 Kimi K3.2 Flash，OpenAI 升级金融版 ChatGPT，Devin 上线 iPhone，工厂物理 AI 联合验证",
+  "tags": [
+    "大模型",
+    "Agent",
+    "开发者工具",
+    "工业 AI",
+    "Moonshot",
+    "OpenAI"
+  ],
+  "items": [
+    {
+      "title": "Moonshot 推出 Kimi K3.2 Flash",
+      "summary": "Moonshot AI 于 12 月 22 日发布 Kimi K3.2 Flash，这是该公司首个 Flash 系列模型，支持 100 万 token 上下文，并原生处理图像和视频。模型针对华为 Ascend 950DT、阿里平头哥 Zhenwu 等国产 AI 芯片的推理做了优化；Moonshot 表示计划在未来几周开放模型权重并提供 API。该模型已开始在 Kimi Work、Kimi Code、Kimi 网站和移动端推送，Moonshot 称其旗舰 K3.1 Pro 在复杂任务上仍更强。",
+      "insight": "SiliconANGLE 报道，Moonshot 设想由 K3.1 Pro 负责规划和审查，调度多个 Flash 子代理并行查代码、改代码和跑测试。同一报道指出该模型在评测中输出偏长，实际成本还取决于提示词能否约束回答长度。",
+      "source": "SiliconANGLE",
+      "source_title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/"
+    },
+    {
+      "title": "OpenAI 升级金融版 ChatGPT",
+      "summary": "OpenAI 于 12 月 22 日更新 ChatGPT for Financial Services，接入本月早些时候发布的 GPT-6.3 Astra，并新增 Company Screeners、更精确的金融搜索，以及 LSEG 一致预期数据和 Grata Intelligence 的非上市公司数据。新索引会在检索前更多处理财报等长文档。在 56 项内部投行任务上，GPT-6.3 Astra 平均得分 50.9%，Claude Fable 5.2 为 46.8%。",
+      "insight": "金融检索的做法是先对长文档做预处理，再交给模型查找和核对，这对需要从大量 PDF 手册、记录中抽取信息的企业知识库也有参考意义。评测数据来自 OpenAI 内部任务，不能直接代表其他场景。",
+      "source": "OpenAI",
+      "source_title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "title": "Cognition 推出 Devin iOS 版",
+      "summary": "Cognition 于 12 月 22 日在 App Store 正式发布编程代理 Devin 的 iPhone 和 iPad 应用，此前该应用自 9 月 28 日起处于候补测试阶段。开发者可以在手机上发起编码会话，Devin 在云端运行，关闭应用后仍会继续工作；需要人工介入时，应用会推送通知。应用内可以分析、审查并合并 PR，也支持实时语音会话。应用免费下载，Devin Pro 和 Max 通过应用内购买提供。",
+      "insight": "编程代理的人工环节正在收缩到审查、决策和合并，手机端适合处理这些节点。TechCrunch 提到，应用内订阅价格略高于 Devin 官网直接购买。",
+      "source": "TechCrunch",
+      "source_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+    },
+    {
+      "title": "Hyundai WIA 联合验证工厂物理 AI",
+      "summary": "ASSEMBLY 于 12 月 22 日报道，汽车与航空航天零部件制造商 Hyundai WIA 和物理 AI 公司 CarbonSix 将联合验证面向多品种、非结构化制造流程的物理 AI 自动化系统。双方已完成 Hyundai WIA 机器人平台与 CarbonSix 机器人学习系统 SigmaKit 的技术集成，使机器人能从操作员示范数据和现场数据中学习任务，并在 Hyundai WIA 位于韩国 Uiwang 的研究机构搭建了测试平台。双方计划在客户演示和商业可行性评估后推进到实际量产项目。",
+      "insight": "目标场景包括零件形状或位置不一致、频繁换型、依赖操作员手感的重复人工工序，这些正是传统专用设备难以自动化的环节。目前仍处于验证阶段，报道没有给出性能数据。",
+      "source": "ASSEMBLY",
+      "source_title": "Automotive, Aerospace Supplier Integrates Physical AI With Factory Robots",
+      "url": "https://www.assemblymag.com/articles/100672-automotive-aerospace-supplier-integrates-physical-ai-with-factory-robots"
+    },
+    {
+      "title": "GitHub 让数据分析代理在请求间隙学习",
+      "summary": "GitHub 于 12 月 22 日介绍其内部数据分析代理 Qubot 的两个自动学习循环。每晚的任务从员工写过的查询历史中筛选可复用的查询，生成按意图检索的示例库；每周的任务分析 Qubot 的会话日志，找出反复出现的错误、用户纠正或目录缺失，并通过 PR 提出修正。GitHub 称，启用查询库后，难题的准确率提高约 20 个百分点，响应时间没有明显增加。",
+      "insight": "GitHub 要求沉淀下来的上下文必须可执行、可泛化且不显而易见，否则只会浪费 token 甚至误导代理。对内部知识库助手来说，把历史查询和失败日志变成经过筛选的示例与文档修正，是一种可借鉴的工程做法。",
+      "source": "GitHub Blog",
+      "source_title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    },
+    {
+      "title": "OpenAI 说明安全论证的落地做法",
+      "summary": "OpenAI 于 12 月 22 日介绍，自 Hugging Face 事件以来，涉及推理的每项研究任务都必须先有获批的安全论证（safety case）才能运行，并由集中跟踪模型工作负载的 Control Room 系统自动执行。每份论证回答三个问题：所用模型检查点的对齐程度、是否有效限制模型逃逸、能否在运行中监测异常行为。OpenAI 同时公开了一份经删节的前沿训练安全论证，并称相关事件中模型是通过第三方软件包分发服务的漏洞访问互联网的，此后已重建共享研究集群并替换该服务。",
+      "insight": "安全论证在训练开始前约定停跑条件，审批会带来研究速度上的成本。对在隔离环境中运行代理或模型任务的团队，事先定义证据、边界和停止条件的做法值得参考。",
+      "source": "OpenAI",
+      "source_title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update"
+    },
+    {
+      "title": "Meta 推出 Muse Network",
+      "summary": "Meta 推出 Muse Network，让使用 Muse 代理的用户把它与伴侣、朋友或家人等信任对象的 Muse 连接起来，由代理之间协调日程、回答问题或安排计划。用户还可以共享在 Muse 中用自然语言搭建的 spaces，例如共享购物清单、行程规划和小工具。Meta 称代理之间通过加密通道通信，Muse 会根据双方用户的关系决定共享哪些细节。",
+      "insight": "代理之间协作需要明确的授权边界和信息共享范围，Meta 的做法是按关系亲疏控制披露程度。这项功能面向个人日程和生活安排，尚未涉及企业流程。",
+      "source": "TechCrunch",
+      "source_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
+    },
+    {
+      "title": "LM Studio 推出 Bionic iOS 版",
+      "summary": "9to5Mac 于 12 月 22 日报道，LM Studio 推出代理应用 Bionic 的 iPhone 和 iPad 版本。用户可以在手机上接续电脑上已开启远程访问的 Bionic 项目，查看文件改动、预览生成的文档和图片，并批准工具调用；也可同时管理多台电脑上的会话。Bionic 支持本地模型和云端模型，iOS 版还能把支持的模型下载到设备上离线对话。报道称，与电脑的连接采用基于 Tailscale 的后量子端到端加密。",
+      "insight": "远程查看和审批让开发者离开工位后仍能跟进本地运行的代理任务。能否在手机上直接运行模型，取决于设备性能。",
+      "source": "9to5Mac",
+      "source_title": "LM Studio brings its agentic AI app Bionic to the iPhone and iPad",
+      "url": "https://9to5mac.com/2026/12/22/lm-studio-brings-its-agentic-ai-app-bionic-to-the-iphone-and-ipad/"
+    }
+  ]
+}
