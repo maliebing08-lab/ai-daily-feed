@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-24",
+  "headline": "Z.ai 开放 GLM-5.4 权重",
+  "intro": "Z.ai 于 12 月 23 日在 Hugging Face 放出旗舰模型 GLM-5.4 的开放权重，开发者可以用 SGLang、vLLM 等框架自行部署。工业侧，HII 与 GrayMatter Robotics 在 Ingalls 船厂完成了机器人喷砂系统的现场验收，Siemens 则开始评估用数字孪生缩短工业机器人换型时间。工程与安全方面，Cloudflare 介绍了把分词和视觉编码拆出去的推理架构，并披露 AI 驱动攻击使其应急响应请求大幅增加。",
+  "excerpt": "Z.ai 开放 GLM-5.4 权重，HII 船厂完成物理 AI 喷砂验收，Cloudflare 拆分推理预处理并披露 AI 攻击上升",
+  "tags": [
+    "开源模型",
+    "GLM-5.4",
+    "工业 AI",
+    "推理",
+    "AI 安全",
+    "Z.ai"
+  ],
+  "items": [
+    {
+      "title": "Z.ai 开放 GLM-5.4 权重",
+      "summary": "Z.ai 于 12 月 23 日在 Hugging Face 发布旗舰模型 GLM-5.4 的开放权重，此前该模型只能通过 Z.ai 自有产品和 API 使用。模型卡称，这是该公司首个基于 Loop Transformer 架构的旗舰模型。权重支持用 SGLang、vLLM、TokenSpeed 和 Transformers 在本地部署。许可证允许免费使用和商用，但若使用者及其关联方经营 Model as a Service，且任意连续 12 个月合计收入超过 10 亿美元，须先通过 Z.ai 的安全审查。",
+      "insight": "开放权重让有足够硬件的团队可以自行部署这一旗舰模型。许可证对大型模型即服务业务设置了审查条件，自建部署前应先核对适用范围。",
+      "source": "Hugging Face",
+      "source_title": "GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4"
+    },
+    {
+      "title": "HII 船厂完成物理 AI 喷砂验收",
+      "summary": "HII 于 12 月 23 日宣布，与 GrayMatter Robotics 在 Ingalls Shipbuilding 部署并验证了 AI 驱动的机器人喷砂系统，这是 HII 船厂的首个物理 AI 应用。该系统装入现有喷砂房，并通过现场验收测试；从最初概念到试点部署用时不到七个月。系统会扫描钢构件，借助 GrayMatter 的 Factory SuperIntelligence 平台，对包括从未见过的几何形状执行喷砂，无需 CAD 模型。工人可以留在喷砂区域外，同时监督作业。",
+      "insight": "造船属于高混合制造，构件形状差异大，按 CAD 逐一编程成本高。公告确认系统已通过现场验收，但没有给出节拍或质量方面的量化结果。",
+      "source": "HII",
+      "source_title": "HII and GrayMatter Robotics Deploy First Physical AI Capability at Ingalls Shipbuilding",
+      "url": "https://hii.com/news/hii-and-graymatter-robotics-deploy-first-physical-ai-capability-at-ingalls-shipbuilding"
+    },
+    {
+      "title": "Fortytwo 发布 Laser Blue",
+      "summary": "Fortytwo 于 12 月 23 日发布通用模型 Laser Blue，面向软件开发、流程自动化、深度研究和科学问题。其 Swarm Decoder 协调多个 DeepSeek V4.1 Flash 1214 实例，让它们并行探索下一步并互相评估提议，再实时合并成一条推理路径。公司称，在 100 多项端到端软件开发任务中，按成功任务计算，Laser Blue 的 token 用量最多比基座模型低 90%。模型可通过兼容 OpenAI 的 API 使用，企业也可以本地部署。",
+      "insight": "这是用多个开源模型实例在推理阶段协作的做法。SiliconANGLE 指出，KernelBench 对比中前沿模型采用未经额外多轮优化的公开成绩，而 Laser Blue 取多轮代码优化后的最好结果，相关数据来自 Fortytwo 自身测试。",
+      "source": "SiliconANGLE",
+      "source_title": "Fortytwo launches Laser Blue, says it beats frontier models at machine learning research",
+      "url": "https://siliconangle.com/2026/12/23/fortytwo-launches-laser-blue-says-it-beats-frontier-models-at-machine-learning-research/"
+    },
+    {
+      "title": "Cloudflare 拆分推理中的分词与编码",
+      "summary": "Cloudflare 于 12 月 23 日介绍 TEPD 分离架构：在已有的 prefill-decode 分离之外，把分词和视觉编码也拆成可独立扩缩的服务。分词服务完全运行在 CPU 上；在其 DeepSeek-V4.1-Flash-1214 生产部署中，四个单 GPU 编码副本支撑整个生产环境。Cloudflare 称，生产环境中 p95 首 token 时间下降 51.9%，每秒处理的提示 token 增加 24.2%。该公司表示将把这一架构用于其服务上的全部模型。",
+      "insight": "多模态请求的图像预处理和视觉编码会与语言模型争用 GPU，挤占 KV cache。把这些阶段拆开后，可以按流量分别扩容，并跳过已缓存请求上重复的图像预处理和视觉编码。",
+      "source": "Cloudflare Blog",
+      "source_title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/"
+    },
+    {
+      "title": "Cloudflare 称 AI 攻击推高应急响应",
+      "summary": "TechCrunch 于 12 月 23 日报道，Cloudflare 表示自 12 月 1 日以来，其网络攻击应急响应团队接到的请求增加了 3000%，攻击者越来越多地使用自主 AI 工具。Cloudflare 称，这些攻击来自包括国家级行为体在内的多方。公司还指出，AI 驱动的攻击往往先针对防御较弱的预发布、开发、测试和质量保证环境，这些环境的监控、补丁和访问控制通常不如生产系统严格。",
+      "insight": "测试和开发环境如果暴露在公网，可能成为自动化攻击的入口。Cloudflare 建议盘点所有域名、子域名和 API 端点，以及影子 IT、遗留域名和新上线的资产，但没有公布应急响应请求的绝对数量。",
+      "source": "TechCrunch",
+      "source_title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
+    },
+    {
+      "title": "Siemens 评估数字孪生用于机器人换型",
+      "summary": "IoT Tech News 于 12 月 23 日报道，Siemens 与 Ohm Robotics 正在评估数字孪生能否减少产线引入新零件时重新编程工业机器人的时间。Siemens Cre8Ventures 将 Ohm Robotics 纳入其 Factory-One 计划。双方提出先以去毛刺为场景：制造商提供新零件的 CAD 文件和合格表面要求，再由 Ohm Robotics 调整已有的去毛刺程序，并在虚拟工位和实体机器人上测试同一流程。",
+      "insight": "换型时间是多品种产线自动化的实际成本。先在仿真中验证新零件，再配置实体机器人，是值得跟踪的工程路径，但目前仍是拟开展的评估，报道没有给出结果。",
+      "source": "IoT Tech News",
+      "source_title": "Siemens explores digital twins for industrial robot programming",
+      "url": "https://iottechnews.com/news/siemens-digital-twins-industrial-robots/"
+    },
+    {
+      "title": "Altman 提议设立联邦 AI 机构",
+      "summary": "OpenAI CEO Sam Altman 于 12 月 23 日在 X 上提议，由美国政府设立一个新的联邦机构，防范 AI 对公众的伤害，并确保人们能够从这项技术中受益。他表示，模型在一些重要方面已经比人更聪明，这一变化需要联邦政府关注。他主张该机构只针对能力最强的实验室，以及合理可能造成灾难性伤害的系统；这些系统须遵守共同的能力上限，并在越过上限前满足安全论证要求。",
+      "insight": "这是企业负责人提出的监管设想，并不是已经通过的立法。TechCrunch 指出，其他 AI 领袖尚未回应这一提议。",
+      "source": "TechCrunch",
+      "source_title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+    }
+  ]
+}
