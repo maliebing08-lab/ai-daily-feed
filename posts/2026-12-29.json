@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-29",
+  "headline": "Dexmal 开源 DM1-Flash",
+  "intro": "Dexmal 于 12 月 28 日开源 5B 参数的机器人基础模型 DM1-Flash，权重和推理代码已公开，并支持思考与非思考两种模式。同一天，Anthropic 在开发者发现 Claude Desktop 内置隐藏设备检查后关闭了该功能；Reflection AI 则说明如何用量化把 Beam 1.0 的长上下文推理从八张 B300 降到四张。工程落地方面，WEX 介绍了用统一 MCP 网关按身份调用企业系统的做法，百度、腾讯、阿里巴巴和字节跳动则在收缩独立的智能体平台。",
+  "excerpt": "Dexmal 开源 DM1-Flash，Anthropic 关闭 Claude 隐藏设备检查，Reflection 优化 Beam 推理，WEX 统一网关",
+  "tags": [
+    "开源模型",
+    "机器人",
+    "AI 安全",
+    "MCP",
+    "推理优化",
+    "Agent"
+  ],
+  "items": [
+    {
+      "title": "Dexmal 开源 DM1-Flash",
+      "summary": "Dexmal 于 12 月 28 日发布并开源 DM1-Flash，这是一个 5B 参数的机器人基础模型，采用 Apache-2.0 许可证。模型从预训练阶段同时学习视觉、语言指令、推理和动作，同一套策略可判断任务进度、规划下一步并生成连续动作。它支持思考模式做显式推理，也支持非思考模式以降低动作生成延迟。公司披露的零样本真机评测覆盖 178 个任务、534 次试验，成功 336 次，成功率 62.92%；上一代 DM0.5 在同一对比中为 24.16%。",
+      "insight": "权重和推理代码放在 GitHub 与 Hugging Face。仓库说明同一天起 vLLM-Omni 原生支持 DM1-Flash，思考和非思考模式都可在单张 GPU 上运行。",
+      "source": "Pandaily",
+      "source_title": "Dexmal Open-Sources DM1-Flash, a 5B Embodied Foundation Model for Robot Tasks",
+      "url": "https://pandaily.com/dexmal-open-sources-dm1-flash-5b-embodied-foundation-model"
+    },
+    {
+      "title": "Anthropic 关闭 Claude 隐藏设备检查",
+      "summary": "Anthropic 已关闭 Claude Desktop 中名为 Umber Finch 的设备校验功能。X 用户 WildVariable01 在离线测试 Windows 版后称，该模块执行了 153 次系统查询，并生成包含 136 个字段的报告，涉及设备标识、硬件和网络信息，以及键盘和鼠标活动等。Anthropic 的 Addy Osmani 回应称，该功能只在部分账户上启用，用于发现账户农场和未经授权转售 Claude 访问权限的行为，并且没有读取用户聊天。",
+      "insight": "功能曝光后已被关闭。开发者若在桌面端接入 Claude，仍需弄清客户端会采集哪些本机信息，以及这些记录是否被保留。",
+      "source": "The Decoder",
+      "source_title": "Anthropic faces criticism over hidden data collection in Claude apps",
+      "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/"
+    },
+    {
+      "title": "Reflection 降低 Beam 1.0 推理显卡数",
+      "summary": "Reflection AI 于 12 月 28 日发布工程说明，介绍 Beam 1.0 的推理优化。BF16 权重占 934 GiB，服务完整的 100 万 token 上下文需要八张 NVIDIA B300。开放的 FP8 和 NVFP4 检查点由同一份 BF16 模型做训练后量化得到，没有再训练，可把这一上下文放到四张 B300 上，并保持约 99% 的基准质量。公司称，开放的 DFlash2 草稿模型让单用户生成速度提高 2 到 3 倍。",
+      "insight": "在 22 项基准的中位数上，FP8 保留了 BF16 的 99.93%，NVFP4 保留了 98.98%。FP8 可在具备 FP8 张量核心的 GPU 上运行，NVFP4 需要原生支持 FP4 的 Blackwell。",
+      "source": "Reflection AI",
+      "source_title": "Serving Beam 1.0 inference efficiency",
+      "url": "https://reflection.ai/blog/beam-inference-efficiency"
+    },
+    {
+      "title": "WEX 用统一 MCP 网关传递身份",
+      "summary": "AWS 于 12 月 28 日介绍，WEX 与 AWS Professional Services 基于 Amazon Bedrock AgentCore 建成共享的 MCP 网关。近 6500 名员工和数量增加的 AI 代理，通过这一服务访问 Jira、GitHub、Splunk 等企业系统。请求按设计携带企业身份提供方 Okta 签发的身份；代表某人执行的调用，使用该人自己的权限。",
+      "insight": "生产网关自 2026 年 5 月运行。截至 12 月 1 日的 90 天里，生产网关处理了约 1420 万次 MCP 请求，其中约 99.4 万次是工具调用，期间没有记录到系统错误。超过 20 个生产网关覆盖 Atlassian、GitHub、Splunk 等系统，新服务在权限确认后可在数小时内上线。",
+      "source": "AWS",
+      "source_title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+    },
+    {
+      "title": "四家大厂收缩独立智能体平台",
+      "summary": "Pandaily 12 月 28 日援引 36Kr 报道称，百度、腾讯、阿里巴巴和字节跳动接连关闭、合并或收缩独立的 AI 智能体平台，把相关能力并入办公软件、云产品和核心应用。百度的 AgentBuilder 计划于 12 月 31 日停止服务，能力并入数字人平台。腾讯元器已于 11 月 9 日停止服务，并引导用户迁移到腾讯云 ADP；围绕开源 OpenClaw 的助手 QClaw 于 12 月 24 日停止运营。",
+      "insight": "阿里云 JVS Claw 表示将于 2027 年 3 月停止服务，字节跳动的 Coze 企业版已停止接受新客户。报道认为，收缩的是要求用户自己搭建助手的独立入口，而不是智能体技术本身。",
+      "source": "Pandaily",
+      "source_title": "Baidu, Tencent, Alibaba and ByteDance Pull Back Standalone AI Agent Platforms",
+      "url": "https://pandaily.com/baidu-tencent-alibaba-bytedance-pull-back-standalone-ai-agent-platforms"
+    },
+    {
+      "title": "Xpeng 芯片业务签重载物理 AI 合作",
+      "summary": "CnEVPost 报道，Xpeng 于 12 月 28 日在微博宣布，其芯片业务主体 Xenith 与 Senior Intelligent Driving、均联智行旗下 Joynext 签署三方战略合作框架协议。三方将基于 Xpeng 自研的 Turing AI 芯片，共同开发高算力域控制器，并推出面向 L4 的重载物理 AI 方案。Senior Intelligent Driving 侧重港口、铁路枢纽等场景物流的无人驾驶。",
+      "insight": "这是 Xenith 对外供应 Turing 芯片的进展之一。面向港口和枢纽物流的域控制器，把车端推理芯片用到重载作业场景，而不只用于乘用车。",
+      "source": "CnEVPost",
+      "source_title": "Xpeng announces new external supply partnership for chip unit following spin-off report",
+      "url": "https://cnevpost.com/2026/12/28/xpeng-external-supply-partnership-chip-unit/"
+    }
+  ]
+}
