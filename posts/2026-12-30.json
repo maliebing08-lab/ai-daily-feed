@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-30",
+  "headline": "Gemini 测试环境代码遭窃取",
+  "intro": "Google 于 12 月 29 日披露，攻击者进入独立云测试环境，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。同日，OpenBMB 开放 MiniCPM-o 5.5 权重，开发者可自行部署这一全双工多模态模型。安全方面，UI-TARS 的 MCP 服务漏洞已被利用，Oh My Pi 维护者错过了审查机器人要求人工决定的修复。AGIBOT 发布人形机器人 NORA，Moore Threads 公布新的训练与推理芯片。",
+  "excerpt": "Google 披露 Gemini 代码被复制，OpenBMB 开放 MiniCPM-o 5.5，UI-TARS 漏洞遭利用，AGIBOT 发布 NORA",
+  "tags": [
+    "AI 安全",
+    "开源模型",
+    "MiniCPM",
+    "Agent",
+    "机器人",
+    "Gemini"
+  ],
+  "items": [
+    {
+      "title": "Google 称测试环境中的 Gemini 代码被复制",
+      "summary": "Google 于 12 月 29 日表示，12 月 24 日和 25 日，一个独立的云测试环境遭到入侵。攻击者利用与员工凭证有关的漏洞，复制了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码。公司称已阻断访问，没有发现模型被篡改、内部人员参与，也没有发现客户、用户或训练数据被访问，其他模型包括未发布的下一代产品也没有迹象显示被触及。",
+      "insight": "这是已公开可用模型的代码被复制，而不是权重或用户数据泄露的确认。Google 表示正与执法部门调查，并提到业界已有多次针对模型代码的访问、蒸馏或外传尝试。",
+      "source": "Google",
+      "source_title": "Unauthorized exfiltration from a testing environment",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+    },
+    {
+      "title": "OpenBMB 开放 MiniCPM-o 5.5 权重",
+      "summary": "OpenBMB 在 12 月 29 日的更新中写明，MiniCPM-o 5.5 的博客、模型权重和部署指南已经开放。该模型采用 35B-A3B 的混合专家架构，可在说话、推理和调用工具的同时持续处理实时视频和音频。它此前于 12 月 23 日先以 API 形式提供，现在可以下载后自行部署。",
+      "insight": "模型卡标注 Apache 2.0，并提到可用 vLLM、SGLang-Omni 和 llama.cpp 等框架推理。官方给出的全双工评测分数来自厂商自己，部署前仍需自行复测。",
+      "source": "Hugging Face",
+      "source_title": "MiniCPM-o 5.5",
+      "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5"
+    },
+    {
+      "title": "UI-TARS 的 MCP 服务漏洞已被利用",
+      "summary": "BleepingComputer 于 12 月 29 日报道，ByteDance 开源电脑操作项目 UI-TARS 的严重漏洞 CVE-2026-81735 正在被利用，可在无需认证的情况下执行命令。Pluto Security 称，相关 MCP 服务以 HTTP 模式启动时会监听所有网络接口，而文档写的是默认只绑定本机。GitHub 源码已在 7 月 1 日修复，但 npm 上的最新版 1.2.4 仍包含有漏洞的代码。",
+      "insight": "研究者建议把受影响的 MCP 服务改到 stdio 模式，或移除、隔离它们，并检查暴露系统和轮换可访问的凭证。另一个 DNS 重绑定问题截至 12 月 28 日仍未修复。",
+      "source": "BleepingComputer",
+      "source_title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
+      "url": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/"
+    },
+    {
+      "title": "AGIBOT 发布人形机器人 NORA",
+      "summary": "AGIBOT 于 12 月 29 日发布 NORA，面向现场表演、观众互动以及娱乐和零售场景中的品牌展示。机器人高 1.74 米、重 49 公斤，最多有 103 个自由度，其中头部有 29 个，可做出 30 多种细微面部表情。它使用 AGIBOT 的 WITA-Omni 多模态模型协调语音、表情、手势和眼神，并能记住此前对话中的细节。公司称目前展示的是概念机，预计 2027 年推出商业版本。",
+      "insight": "NORA 面向演出和接待，而不是产线作业。商业版本尚未推出，现阶段能看到的是概念机能力和品牌合作意向。",
+      "source": "AGIBOT",
+      "source_title": "AGIBOT Unveils NORA, an Advanced AI-Powered Hyper-Humanoid Robot Built to Perform and Interact with Audiences",
+      "url": "https://www.agibot.com/news/newsroom/agibot-unveils-nora-an-advanced-ai-powered-hyper-vb4epx"
+    },
+    {
+      "title": "Moore Threads 公布新训练与推理芯片",
+      "summary": "Moore Threads 于 12 月 29 日在年度开发者大会上发布旗舰训练芯片 MTT S6000 和推理芯片 MTT T1000，同时介绍可容纳 10 万张 GPU 的超算架构。S6000 支持原生 FP4 计算和更高带宽的 GPU 互联。配套的 SGX6000H 服务器集成 16 颗 S6000 和 2.3TB 内存，公司称其大模型训练性能约为上一代 S5000 平台的五倍。",
+      "insight": "T1000 面向大语言模型、视频生成、搜索和推荐等推理负载。性能倍数是公司自己的说法，采购前还要看实际模型和软件栈的测试。",
+      "source": "TechNode",
+      "source_title": "Moore Threads unveils new AI training and inference chips alongside 100,000-GPU cluster",
+      "url": "https://technode.com/2026/12/29/moore-threads-unveils-new-ai-training-and-inference-chips-alongside-100000-gpu-cluster/"
+    },
+    {
+      "title": "Oh My Pi 错过审查机器人的人工复核请求",
+      "summary": "VentureBeat 于 12 月 29 日报道，开源编程智能体 Oh My Pi 的 AI 代码审查机器人 roboomp 在 12 月 1 日指出，一项针对自身缺陷的修复需要维护者决定。项目维护者告诉 VentureBeat，他们没有看到这次请求。26 天后，参与该项目的安全研究者 Rad Kawar 在授权测试中利用该缺陷取得密钥，并直接改动了主分支上的 README。",
+      "insight": "修复本身也由智能体编写、测试和审查，提交说明写明没有人读过这份差异。报道援引的建议是，审查机器人应只读代码，而不应具备改动主分支的权限。",
+      "source": "VentureBeat",
+      "source_title": "Oh My Pi maintainers missed their AI bot’s request to review a security fix. A researcher exploited the flaw 26 days later.",
+      "url": "https://venturebeat.com/security/oh-my-pi-maintainers-missed-their-ai-bots-request-to-review-a-security-fix-a-researcher-exploited-the-flaw-26-days-later"
+    },
+    {
+      "title": "PlayStation 隐私政策允许用个人数据训练 AI",
+      "summary": "The Verge 于 12 月 29 日报道，Sony 更新后的 PlayStation 隐私政策允许使用个人信息来开发和训练人工智能与机器学习模型，变更自 2026 年 9 月 29 日起生效。用户直到上周才收到通知，通知写明这些变更无需用户操作即可生效。报道称，该政策没有给玩家提供清晰的退出方式。",
+      "insight": "政策列出的个人信息可能包括姓名、用户名、邮箱、地址、出生日期和账单信息等。接入或评估消费级平台数据时，需要核对这类条款是否允许把账户数据用于模型训练。",
+      "source": "The Verge",
+      "source_title": "PlayStation has been training AI on your personal data for months",
+      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+    }
+  ]
+}
