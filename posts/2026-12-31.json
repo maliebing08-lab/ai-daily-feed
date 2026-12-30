@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-31",
+  "headline": "Xiaomi 发布工厂实测机器人模型",
+  "intro": "Xiaomi 于 12 月 30 日发布具身模型 Xiaomi-Robotics-2，并公布机器人在电动车工厂连续 20 小时折箱的结果。同一天，ByteDance 推出可编排的世界模型 SeedWorld，Alibaba 发布 Qwen-Audio-4 语音模型和可连续编辑的 Qwen-Image-3.5。Moonshot AI 为 Kimi 加上生命科学工具套件，Anthropic 则把 Claude Opus 5.6 纳入默认保留 30 天数据的范围。",
+  "excerpt": "Xiaomi 发布具身模型 Xiaomi-Robotics-2，ByteDance 推出 SeedWorld，Alibaba 发布新的语音与图像模型。",
+  "tags": [
+    "具身智能",
+    "机器人",
+    "多模态",
+    "开发者工具",
+    "Anthropic",
+    "工业应用"
+  ],
+  "items": [
+    {
+      "title": "Xiaomi 发布 Robotics-2 具身模型",
+      "summary": "Xiaomi 于 12 月 30 日发布通用机器人基础模型 Xiaomi-Robotics-2。公司称，在训练中未见过的环境里，模型仅凭自然语言指令完成了 200 多项开放任务。在电动车超级工厂的折箱工位，两台搭载该模型的机器人连续自主运行 20 小时，共折叠 3294 个料箱。Xiaomi 表示计划开源该模型并提供 API，目前代码仓库仍只有说明和许可证。",
+      "insight": "工厂连续运行比单次演示更能说明具身模型能否进入产线。开源尚未落地，现阶段能核对的是公司公布的任务和工厂结果。",
+      "source": "Pandaily",
+      "source_title": "Xiaomi Releases Xiaomi-Robotics-2 Embodied Model After 20-Hour Factory Run",
+      "url": "https://pandaily.com/xiaomi-robotics-2-embodied-model-20-hour-factory-run"
+    },
+    {
+      "title": "ByteDance 推出可编排世界模型 SeedWorld",
+      "summary": "ByteDance 发布 SeedWorld，用来生成带物理效果和声音的三维场景，并让用户分别控制空间、时间和交互。用户可以用文字、图像、视频、草图或三维形状起稿，再布置物体、指定运动路径和镜头。SeedWorld 1.0 Preview 目前只向受邀的企业合作伙伴开放，其他人可以在官网加入候补名单。开发者称，在模拟器中训练后，早期实验里真实机器人的成功率有所提高。",
+      "insight": "相比只靠文字提示，可编排的场景和路径更接近仿真与内容制作需要的控制方式。当前仍是邀请预览，外部还难以自行复现这些演示。",
+      "source": "The Decoder",
+      "source_title": "Bytedance launches SeedWorld, a \"programmable world model\" for creating interactive 4D worlds",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/"
+    },
+    {
+      "title": "Alibaba 发布 Qwen-Audio-4 语音模型",
+      "summary": "Alibaba 于 12 月 30 日发布 Qwen-Audio-4 系列，覆盖实时语音交互、语音合成和语音识别，部分后训练在自研的 Zhenwu 芯片上完成。Qwen-Audio-4-Live 可以边听边说，并根据语境、语气和停顿判断何时接话，用户也可以用语音下达、修改或取消编码任务。语音合成模型支持 138 种语言和 24 种方言，三款模型均已通过 Qwen API 提供。",
+      "insight": "实时语音里直接改编码任务，说明语音接口开始进入开发流程。接入前仍要确认可用区域，有报道称该 API 目前只在阿里云中国站开放。",
+      "source": "TechNode",
+      "source_title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips",
+      "url": "https://technode.com/2026/12/30/alibaba-launches-qwen-audio-4-models-trained-partly-on-its-own-ai-chips/"
+    },
+    {
+      "title": "Qwen-Image-3.5 支持上百轮连续改图",
+      "summary": "Alibaba 发布图像生成与编辑模型 Qwen-Image-3.5。团队称，它在连续编辑时更能保留此前改动，并称可在 100 多次连续编辑中保持像素级精度。模型一次最多接受 10 张参考图，也可以直接生成带透明通道的 RGBA 图像，不必再单独抠图。",
+      "insight": "连续编辑时细节是否漂移，决定它能不能用于反复改稿的设计流程。上述精度说法来自团队自己的演示，还不是独立评测。",
+      "source": "The Decoder",
+      "source_title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/"
+    },
+    {
+      "title": "Kimi 上线生命科学工具套件",
+      "summary": "Moonshot AI 于 12 月 30 日推出「Kimi 生命科学」套件，在 Kimi Work 和 Kimi.com 上线，并同步到 Kimi Hosted Agents，可通过开放平台 API 调用。套件一次安装即可启用 20 个科研技能，连接 10 多个生物医学数据库，覆盖靶点评估、组学分析、蛋白质设计、科研绘图和论文撰写。官方称这是早期版本，后续会继续改进工具调用。",
+      "insight": "把文献库和实验分析技能装进同一个助手，科研人员不必自己搭一套计算环境。早期版本的工具选择是否稳定，还要看实际使用反馈。",
+      "source": "Kimi",
+      "source_title": "开放模型加速科学研究：科研工作者如何使用 Kimi？",
+      "url": "https://www.kimi.com/news/open-model-for-science"
+    },
+    {
+      "title": "Anthropic 限制 Opus 5.6 的零数据保留",
+      "summary": "Anthropic 把默认保留 30 天数据的政策扩展到 Claude Opus 5.6。此前这一政策只适用于 Fable 和 Mythos，Opus 5.5 仍然豁免。对签有零数据保留协议的企业，新规则适用于 API、Claude Code、AWS Bedrock、Google Cloud 和 Microsoft Foundry，不影响使用 Claude 应用的消费者。公司称保留数据是为了发现跨多次请求的攻击，且不会用这些数据训练模型。",
+      "insight": "依赖零保留协议的团队，要么申请例外，要么改用 Opus 5.5，或评估仍在测试的 Enterprise Frontier Safeguards。选型时要把数据保留条件单独核对。",
+      "source": "The Decoder",
+      "source_title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+    },
+    {
+      "title": "Senpex 用 MCP 服务查询物流运营数据",
+      "summary": "美国和加拿大的末端配送平台 Senpex 与合作伙伴 New Math Data，在 Amazon Bedrock AgentCore 上建了一个物流 MCP 服务，调度人员可以用自然语言查询实时运营数据。过去这类问题要等开发人员写 SQL，往往要几十分钟到数小时。报道称，系统自 2026 年 8 月起投入生产，常规运营问题现在常在 60 秒内得到回答，司机绩效报告也改为按日、周、月自动生成。",
+      "insight": "对已有数据仓库的运营团队，MCP 服务可以把查询入口交给不懂 SQL 的调度人员。效果数字来自客户和合作伙伴，适合作为架构参考，不宜直接当成普遍收益。",
+      "source": "AWS",
+      "source_title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+    }
+  ]
+}
